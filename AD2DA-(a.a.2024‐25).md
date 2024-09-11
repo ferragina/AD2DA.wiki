@@ -1,4 +1,4 @@
-This is the material for the course "Algorithms and Data structures for Data-intensive Applications" at the University of Pisa
+This is the material for the course "_Algorithms and Data structures for Data-intensive Applications_", taught in the master program in [Informatics for Digital Health](https://didattica.di.unipi.it/en/master-programme-in-informatics-for-digital-health/), held at the Department of Computer Science of the University of Pisa.
 
 ## General Infos
 
