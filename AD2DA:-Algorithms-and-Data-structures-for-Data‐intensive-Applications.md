@@ -28,9 +28,9 @@ The course consists of 2 hours of lectures in the first three days of the week, 
 
 The exam will consist of a written test including two parts: **exercises and "oral" questions**. The exam is passed if in both parts the student gets a sufficient score (expressed in 30), which is then averaged.
 
-The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even of different exam sessions. The exam dates are the ones indicated in the calendar on ESAMI. In the case that the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam, but this may occur just once. The second time this happens, the rank of the first part is dropped, and the student has to do both parts again.
+The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even of different exam sessions. The exam dates are indicated in the calendar on ESAMI. In the case that the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam, but this may occur just once. The second time this happens, the rank of the first part is dropped, and the student has to do both parts again.
 
-The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="">web site</a> of the University of Pisa, where you have to register to participate to the exam.
+The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
 - 00/00/2024, start at 00:00, room 00: text, results.
 
@@ -45,7 +45,7 @@ These knowledge and skills constitute the building blocks upon which Big Data pl
 The theoretical lectures will be complemented by some hands-on experience in coding with relevant programming libraries that offer the above-mentioned building blocks. The course provides most of the algorithmic prerequisites for the other courses of this master’s degree. 
 
 
-## Syllabus 
+### Syllabus 
   * Key issues about I/Os, streaming, and hierarchical memory in managing massive datasets.
   * Algorithmic and data structure issues concerning atomic versus variable-length items.
   * Two fundamental tools: sorting and permuting.
