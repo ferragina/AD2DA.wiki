@@ -7,7 +7,7 @@ These knowledge and skills constitute the building blocks upon which Big Data pl
 The theoretical lectures will be complemented by some hands-on experience in coding with relevant programming libraries that offer the above-mentioned building blocks. The course provides most of the algorithmic prerequisites for the other courses of this master’s degree. 
 
 
-### Syllabus 
+## Syllabus 
   * Key issues about I/Os, streaming, and hierarchical memory in managing massive datasets.
   * Algorithmic and data structure issues concerning atomic versus variable-length items.
   * Two fundamental tools: sorting and permuting.
@@ -20,6 +20,6 @@ The theoretical lectures will be complemented by some hands-on experience in cod
 
 Lectures will include in-depth discussions on the practical efficiency of the proposed algorithms and data structures, plus hands-on experience with coding solutions for some topics.
 
-### Academic Years
+## Academic Years
 
 For the content of the course in the various academic years, please refer to the menù on the right of this page. 
