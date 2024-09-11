@@ -1,1 +1,0 @@
-This page is the master of this course
