@@ -19,3 +19,7 @@ The theoretical lectures will be complemented by some hands-on experience in cod
 
 
 Lectures will include in-depth discussions on the practical efficiency of the proposed algorithms and data structures, plus hands-on experience with coding solutions for some topics.
+
+### Academic Years
+
+For the content of the course in the various academic years, please refer to the menù on the right of this page. 
