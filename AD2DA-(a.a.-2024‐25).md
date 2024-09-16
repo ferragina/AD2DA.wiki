@@ -80,8 +80,8 @@ The content of the course will be covered mostly by the book published by *Cambr
   <tbody>
     <tr>
       <th scope="row">16/09/2024</th>
-      <td>Key issues about I/Os, RAM _versus_ two-level memory model, (asymptotic) time and I/O-complexity, the role of the hierarchical memory in managing massive datasets, an example of I/O-analysis.</td>
-      <td>...</td>
+      <td>Key issues about I/Os, RAM *versus* two-level memory model, (asymptotic) time and I/O-complexity, the role of the hierarchical memory in managing massive datasets, an example of I/O-analysis.</td>
+      <td> Chap. 1 </td>
     </tr>
 <tr> <th scope="row">00/00/24</th>
       <td>....</td>
