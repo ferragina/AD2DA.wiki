@@ -74,7 +74,7 @@ The content of the course will be covered mostly by the book published by *Cambr
     <tr>
       <th scope="col">Date</th>
       <th scope="col">Topic</th>
-      <th scope="col">Notes</th>
+      <th scope="col">Notes and Refs</th>
     </tr>
   </thead>
   <tbody>
