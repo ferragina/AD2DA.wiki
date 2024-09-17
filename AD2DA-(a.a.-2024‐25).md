@@ -83,6 +83,10 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td>Key issues about I/Os, RAM *versus* two-level memory model, (asymptotic) time and I/O-complexity, the role of the hierarchical memory in managing massive datasets, an example of I/O-analysis.</td>
       <td> Chap. 1 </td>
     </tr>
+<tr> <th scope="row">17/09/24</th>
+      <td> Some example of I/O-analysis: binary search versus B-tree search. Sorting versus Permuting, RAM versus two-level memory model. Designing a scan_and_sort-based permuter. I/O-complexity of sorting and permuting. I/O-complexity of the binary mergesort. </td>
+      <td> Sect. 5.1, 5.1.1. </td>
+</tr>
 <tr> <th scope="row">00/00/24</th>
       <td>....</td>
       <td>...</td>
