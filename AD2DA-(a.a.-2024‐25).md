@@ -89,7 +89,7 @@ The content of the course will be covered mostly by the book published by *Cambr
 </tr>
 <tr>
       <th scope="row"> </th>
-      <td>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design and Master Theorem for solving recurrent relations; and Binary Search Trees. </td>
+      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design and Master Theorem for solving recurrent relations; and Binary Search Trees.</i> </td>
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 
@@ -97,40 +97,5 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td>Multi-way mergesort: I/O complexity and examples or real cases. The case of D disks, and the disk striping technique. Sampling m items out of n: the case of n known. </td>
       <td>Sect. 5.1.3 and 5.4 (no Greed Sort), 3.1 and 3.2. </td>
 </tr>
-<tr>
-      <th scope="row">00/00/24</th>
-      <td>Algorithmic and data structure issues concerning atomic versus variable-length items.</td>
-      <td>...</td>
-    </tr>
-     <tr>
-      <th scope="row">00/00/24</th>
-      <td>Two fundamental tools: sorting and permuting.</td>
-      <td>...</td>
-    </tr>
-     <tr>
-      <th scope="row">00/00/24</th>
-      <td>Key-value stores: From basic to advanced hash tables and tries.</td>
-      <td>...</td>
-    </tr>
-    <tr>
-      <th scope="row">00/00/24</th>
-      <td>Textual search engines: compressing and accessing posting lists (integer sequences) and text collections. Deduplicating similar/equal texts, clustering text collections. </td>
-      <td>...</td>
-    </tr>
-    <tr>
-      <th scope="row">00/00/24</th>
-      <td>Bio-Informatics engines: compressing and indexing arbitrary text for substring search, exact or approximate. </td>
-      <td>...</td>
-    </tr>
-    <tr>
-      <th scope="row">00/00/24</th>
-      <td>Vector DBs: nearest neighbor search, hamming, or Euclidean distance. </td>
-      <td>...</td>
-    </tr>
-    <tr>
-      <th scope="row">00/00/24</th>
-      <td>Advanced storage: Streaming and random access to compressed raw files, time series, and (labeled) graphs. </td>
-      <td>...</td>
-    </tr>
   </tbody>
 </table>
