@@ -93,9 +93,9 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 
-<tr> <th scope="row">00/00/24</th>
-      <td>....</td>
-      <td>...</td>
+<tr> <th scope="row">18/09/24</th>
+      <td>Multi-way mergesort: I/O complexity and examples or real cases. The case of D disks, and the disk striping technique. Sampling m items out of n: the case of n known. </td>
+      <td>Sect. 5.1.3 and 5.4 (no Greed Sort), 3.1 and 3.2. </td>
 </tr>
 <tr>
       <th scope="row">00/00/24</th>
