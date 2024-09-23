@@ -97,5 +97,9 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td>Multi-way mergesort: I/O complexity and examples or real cases. The case of D disks, and the disk striping technique. Sampling m items out of n: the case of n known. </td>
       <td>Sect. 5.1.3 and 5.4 (no Greed Sort), 3.1 and 3.2. </td>
 </tr>
+<tr> <th scope="row">23/09/24</th>
+      <td>Sampling m items from a stream of unknown length n: by a heap or by a reservoir, with their probabilistic analysis. Randomised data structure: skip list, with its time and space complexity.  </td>
+      <td>Sect. 3.3, and <a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes on skip list</a></td>
+</tr>
   </tbody>
 </table>
