@@ -48,7 +48,7 @@ The theoretical lectures will be complemented by some hands-on experience in cod
 ## Syllabus 
   * Key issues about I/Os, streaming, and hierarchical memory in managing massive datasets.
   * Algorithmic and data structure issues concerning atomic versus variable-length items.
-  * Three fundamental tools: sorting, permitting, and sampling.
+  * Three fundamental tools: sorting, permuting, and sampling.
   * Key-value stores: From basic to advanced hash tables and tries. 
   * Textual search engines: compressing and accessing posting lists (integer sequences) and text collections. Deduplicating similar/equal texts, clustering text collections.
   * Bio-Informatics engines: compressing and indexing arbitrary text for substring search, exact or approximate.
