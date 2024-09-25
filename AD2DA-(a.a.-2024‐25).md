@@ -101,5 +101,9 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td>Sampling m items from a stream of unknown length n: by a heap or by a reservoir, with their probabilistic analysis. Randomised data structure: skip list, with its time and space complexity.  </td>
       <td>Sect. 3.3, and <a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes on skip list</a></td>
 </tr>
+<tr> <th scope="row">25/09/24</th>
+      <td>Sorting strings: the case of qsort with time/space analysis; the lower bound in the comparison model. LSD Radix sort with time/space complexity analysis. MSD Radix sort with time/space complexity analysis. The Trie data structure, building and searching a pattern, with time/space complexity. </td>
+      <td>Sect. 7.1 and 7.2.</td>
+</tr>
   </tbody>
 </table>
