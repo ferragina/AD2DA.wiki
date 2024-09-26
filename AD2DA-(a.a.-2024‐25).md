@@ -22,7 +22,7 @@ The course consists of 2 hours of lectures in the first three days of the week, 
 
 - Monday:  11:00 - 13:00, Room PS4 
 - Tuesday: 11:00 - 13:00, Room PS4 
-- Wednesday:  11:00 - 13:00, Room Fib C 
+- Wednesday:  11:00 - 13:00, Room Fib L1 
 
 ## Exam 
 
