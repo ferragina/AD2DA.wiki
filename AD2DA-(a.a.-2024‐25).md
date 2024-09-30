@@ -102,8 +102,17 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td>Sect. 3.3, and <a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes on skip list</a></td>
 </tr>
 <tr> <th scope="row">25/09/24</th>
-      <td>Sorting strings: the case of qsort with time/space analysis; the lower bound in the comparison model. LSD Radix sort with time/space complexity analysis. MSD Radix sort with time/space complexity analysis. The Trie data structure, building and searching a pattern, with time/space complexity. </td>
+      <td>Sorting strings: the case of qsort with time/space analysis; the lower bound in the comparison model. LSD Radix sort with time/space complexity analysis. MSD Radix sort with time/space complexity analysis. The Trie data structure, building and searching a pattern, with the analysis of time/space complexity. </td>
       <td>Sect. 7.1 and 7.2.</td>
 </tr>
+<tr> <th scope="row">30/09/24 (part 1)</th>
+      <td>Uncompacted trie and compacted trie, implementation with hash tables, and analysis of time and space. Ternary search tree, with time analysis. </td>
+      <td>Sect. 7.3</td>
+</tr>
+<tr> <th scope="row">30/09/24 (part 2)</th>
+      <td>Exercises on tries and ternary search trees. Multi-key quicksort with time/space analysis and its optimality. </td>
+      <td>Sect. 7.3</td>
+</tr>
+
   </tbody>
 </table>
