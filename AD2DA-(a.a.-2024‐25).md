@@ -118,7 +118,7 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td><a href="https://www.dropbox.com/scl/fi/ebhfx4wnzo0drhd9fk4qw/Lect-04-LSH-technique-and-dedup.pptx?rlkey=jjzi6r5dgfq3012jg3dtxn4q1&dl=0">Notes</a></td>
 </tr>
 <tr> <th scope="row">02/10/24</th>
-      <td>Locality sensitive hashing, the case of Cosine-similarity distance and the case of file similarity (aka edit distance), with probabilistic analysis. </td>
+      <td>Locality sensitive hashing, the case of Cosine-based similarity, and the case of file similarity (aka edit distance), with their probabilistic analysis. </td>
       <td>Same notes as previous lecture.</td>
 </tr>
   </tbody>
