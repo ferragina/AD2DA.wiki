@@ -113,11 +113,11 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td>Exercises on tries and ternary search trees. Multi-key quicksort with time/space analysis and its optimality. </td>
       <td>Sect. 7.3</td>
 </tr>
-<tr> <th scope="row">01/10/24 (part 2)</th>
+<tr> <th scope="row">01/10/24</th>
       <td>Dedup of equal objects (files, strings, etc.) via sorting, hash tables in memory, and hash-based sorting (with its probabilistic analysis). Dedup of similar objects: Locality-sensitive hashing, the case of Hamming distance, with probabilistic analysis. </td>
       <td><a href="https://www.dropbox.com/scl/fi/ebhfx4wnzo0drhd9fk4qw/Lect-04-LSH-technique-and-dedup.pptx?rlkey=jjzi6r5dgfq3012jg3dtxn4q1&dl=0">Notes</a></td>
 </tr>
-<tr> <th scope="row">02/10/24 (part 2)</th>
+<tr> <th scope="row">02/10/24</th>
       <td>Locality sensitive hashing, the case of Cosine-similarity distance and the case of file similarity (aka edit distance), with probabilistic analysis. </td>
       <td>Same notes as previous lecture.</td>
 </tr>
