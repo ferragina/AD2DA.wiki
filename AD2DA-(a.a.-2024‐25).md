@@ -121,5 +121,9 @@ The content of the course will be covered mostly by the book published by *Cambr
       <td>Locality sensitive hashing, off-line and on-line over hamming distance, the case of Cosine-based similarity, and the case of file similarity (aka edit distance), with their probabilistic analysis. </td>
       <td>Same notes as previous lecture.</td>
 </tr>
+<tr> <th scope="row">07/10/24</th>
+      <td>Locality sensitive hashing: the case of documents; singling, Jaccard similarity and its sketches, with their probabilistic analysis. </td>
+      <td>Same notes as previous lecture.</td>
+</tr>
   </tbody>
 </table>
