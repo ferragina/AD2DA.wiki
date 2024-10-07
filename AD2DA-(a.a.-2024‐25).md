@@ -65,7 +65,7 @@ I strongly suggest refreshing your knowledge about basic Algorithms and Data Str
 
 The content of the course will be covered mostly by the book published by *Cambridge University Press* as <a href="https://www.cambridge.org/core/books/pearls-of-algorithm-engineering/95061352D7263CCCBD4F243018236EB2">Pearls of Algorithm Engineering</a> (with its [Errata Corrige](https://docs.google.com/document/d/1FhZ6HbhOxulCDzuAaGdUN8zEkTQbeCO3jJlOFklB6gM)), and in some small parts by notes and GitHub refs that will provide the materials of hands-on sessions.
 
-If students wish to train themselves on the topics of this course, they can select some useful exercises from [Superset of possible exercises](https://www.dropbox.com/s/qgb1im1o37lsgp0/Exercises%20for%20AD2DA.zip?dl=0) exams.
+If students wish to train themselves on the topics of this course, they can select some useful exercises from [Superset of possible exercises](https://www.dropbox.com/s/qgb1im1o37lsgp0/Exercises%20for%20AD2DA.zip?dl=0).
 
 
 ## Lectures (TO BE CHANGED SIGNIFICANTLY) 
