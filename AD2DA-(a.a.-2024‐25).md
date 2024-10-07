@@ -68,7 +68,7 @@ The content of the course will be covered mostly by the book published by *Cambr
 If students wish to train themselves on the topics of this course, they can select some useful exercises from the following [superset](https://www.dropbox.com/s/qgb1im1o37lsgp0/Exercises%20for%20AD2DA.zip?dl=0).
 
 
-## Lectures (TO BE CHANGED SIGNIFICANTLY) 
+## Lectures 
 
 
 <table class="table">
