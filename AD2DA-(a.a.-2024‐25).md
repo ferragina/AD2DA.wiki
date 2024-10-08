@@ -127,5 +127,10 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Locality sensitive hashing: the case of documents; singling, Jaccard similarity and its sketches, with their probabilistic analysis. </td>
       <td>Same notes as previous lecture.</td>
 </tr>
+<tr> <th scope="row">08/10/24</th>
+      <td>The structure of a (Web) search engine: crawler, indexer, retriever, ranker. Inverted list: dictionary + posting lists, with examples. How to index a dictionary of variable length strings: (compacted) tries, Patricia trie, and two-level indexing with Front coding.</td>
+      <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
+</tr>
+
   </tbody>
 </table>
