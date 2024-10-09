@@ -132,7 +132,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
 </tr>
 <tr> <th scope="row">09/10/24</th>
-      <td>Examples of two-level indexing for exact search and prefix search. List intersection: merge-based approach, binary-search-based approach, mutual partitioning, and two-level intersection. </td>
+      <td>Examples of two-level indexing for exact search and prefix search. Auto-completion search. List intersection: merge-based approach, binary-search-based approach, mutual partitioning, and two-level intersection. </td>
       <td>Chap. 6 (no 6.3).</td>
 </tr>
 
