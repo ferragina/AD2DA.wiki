@@ -135,6 +135,13 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Examples of two-level indexing for exact search and prefix search. Auto-completion search. List intersection: merge-based approach, binary-search-based approach, mutual partitioning, and two-level intersection. </td>
       <td>Chap. 6 (no 6.3).</td>
 </tr>
-
+<tr> <th scope="row">14/10/24 (part 1)</th>
+      <td>Hash tables and the dictionary problem. Univeral hashing: definition, properties, use in hashing with chaining. One example with proof, one example without proof. </td>
+      <td>Chap 8, sect. 8.1, 8.2, 8.3 (theorem 8.3 no).</td>
+</tr>
+<tr> <th scope="row">14/10/24 (part 2)</th>
+      <td>Cuckoo hashing: definition, properties, time and space complexity of the various operations (with proof). </td>
+      <td>Sect 8.5.</td>
+</tr>
   </tbody>
 </table>
