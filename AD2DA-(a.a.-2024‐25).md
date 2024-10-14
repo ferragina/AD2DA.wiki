@@ -136,11 +136,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Chap. 6 (no 6.3).</td>
 </tr>
 <tr> <th scope="row">14/10/24 (part 1)</th>
-      <td>Hash tables and the dictionary problem. Univeral hashing: definition, properties, use in hashing with chaining. One example with proof, one example without proof. </td>
+      <td>Hash tables and the dictionary problem. Universal hashing: definition, properties, use in hashing with chaining. One example with proof, one example without proof. </td>
       <td>Chap 8, sect. 8.1, 8.2, 8.3 (theorem 8.3 no).</td>
 </tr>
 <tr> <th scope="row">14/10/24 (part 2)</th>
-      <td>Cuckoo hashing: definition, properties, time and space complexity of the various operations (with proof). </td>
+      <td>Cuckoo hashing: definition, properties, time and space complexity of the various operations (with proof). Minimal ordered perfect hashing: definition, properties, and implementation. Examples of Cuckoo and MOPH. </td>
       <td>Sect 8.5.</td>
 </tr>
   </tbody>
