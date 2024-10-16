@@ -143,5 +143,9 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Cuckoo hashing: definition, properties, time and space complexity of the various operations (with proof). Minimal ordered perfect hashing: definition, properties, and implementation. Examples of Cuckoo and MOPH. </td>
       <td>Sect 8.5 and 8.6.</td>
 </tr>
+<tr> <th scope="row">16/10/24 (part 2)</th>
+      <td>Exercises. </td>
+      <td></td>
+</tr>
   </tbody>
 </table>
