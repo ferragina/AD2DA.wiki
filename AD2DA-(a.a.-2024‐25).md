@@ -147,5 +147,9 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Exercises. </td>
       <td></td>
 </tr>
+<tr> <th scope="row">21/10/24 (part 2)</th>
+      <td>Bloom Filter: properties, operations (interest and search), time and space cost, with proofs. Exercises. </td>
+      <td></td>
+</tr>
   </tbody>
 </table>
