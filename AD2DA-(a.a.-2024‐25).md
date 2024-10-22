@@ -156,7 +156,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td><a href="https://www.dropbox.com/scl/fi/hcdmyhgbkl0g4c7kxmgog/TF-IDF.ppt?rlkey=2kpvc7jn3h1nvsguuxcy3gdck&dl=0">Slides</a></td>
 </tr>
 <tr> <th scope="row">23/10/24</th>
-      <td> </td>
+      <td>Elastic search: an hands-on experience</td>
       <td></td>
 </tr>
 <tr> <th scope="row">28/10/24</th>
