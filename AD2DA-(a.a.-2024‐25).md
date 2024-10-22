@@ -151,5 +151,9 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Bloom Filter: properties, operations (interest and search), time and space cost, with proofs. Exercises. </td>
       <td></td>
 </tr>
+<tr> <th scope="row">22/10/24</th>
+      <td>Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, cosine similarity and its computation via Inverted Lists. Some approaches to speed up the computation of the "best" documents for a query. Exercises. </td>
+      <td></td>
+</tr>
   </tbody>
 </table>
