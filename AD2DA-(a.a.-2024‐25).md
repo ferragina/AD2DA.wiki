@@ -32,7 +32,7 @@ The first (exercises) and the second (theory questions) parts of the exam can be
 
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
-- 00/00/2024, start at 00:00, room 00: text, results.
+- 11/11/2024, start at 11:00, room PS4 - Midterm Exam: text, results.
 
 
 
