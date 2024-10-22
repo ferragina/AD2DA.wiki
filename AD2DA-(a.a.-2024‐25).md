@@ -153,7 +153,7 @@ If students wish to train themselves on the topics of this course, they can sele
 </tr>
 <tr> <th scope="row">22/10/24</th>
       <td>Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, cosine similarity and its computation via Inverted Lists. Some approaches to speed up the computation of the "best" documents for a query. Exercises. </td>
-      <td></td>
+      <td><a href="https://www.dropbox.com/scl/fi/hcdmyhgbkl0g4c7kxmgog/TF-IDF.ppt?rlkey=2kpvc7jn3h1nvsguuxcy3gdck&dl=0">Slides</a></td>
 </tr>
   </tbody>
 </table>
