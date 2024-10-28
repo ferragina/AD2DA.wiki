@@ -160,8 +160,8 @@ If students wish to train themselves on the topics of this course, they can sele
       <td><a href="https://www.dropbox.com/scl/fi/fi58ga63pnljdl0moxbts/Elastic_code_and_data.zip?rlkey=cbx2o392qfb4hup2fmixq0jo0&dl=0">Code</a> and <a href="https://www.dropbox.com/scl/fi/3we4plk5ya2tci2znz0qz/ElasticSearch2024.pptx?rlkey=mbni23gdtlk80z3agow36qa33&dl=0">slides</a></td>
 </tr>
 <tr> <th scope="row">28/10/24</th>
-      <td> </td>
-      <td></td>
+      <td>Document similarity search by clustering. How to implement e-errors search via overlap distance and k-grams. Prefix/suffix search via the Permuterm index.</td>
+      <td>slides of previous lecture</td>
 </tr>
 <tr> <th scope="row">29/10/24</th>
       <td> </td>
