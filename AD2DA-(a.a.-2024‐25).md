@@ -164,7 +164,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>slides of previous lecture</td>
 </tr>
 <tr> <th scope="row">29/10/24</th>
-      <td> </td>
+      <td>Exercises</td>
       <td></td>
 </tr>
 <tr> <th scope="row">30/10/24</th>
