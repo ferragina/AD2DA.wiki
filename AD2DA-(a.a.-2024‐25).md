@@ -168,7 +168,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td></td>
 </tr>
 <tr> <th scope="row">30/10/24</th>
-      <td> </td>
+      <td>Dynamic Programming: fibonacci, edit distance, weighted edit distance, dynamic time warping. And exercises. </td>
       <td></td>
 </tr>
 <tr> <th scope="row">04/11/24</th>
