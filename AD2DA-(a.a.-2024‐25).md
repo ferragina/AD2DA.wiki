@@ -172,7 +172,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td></td>
 </tr>
 <tr> <th scope="row">04/11/24</th>
-      <td> </td>
+      <td>Exercises</td>
       <td></td>
 </tr>
 <tr> <th scope="row">05/11/24</th>
