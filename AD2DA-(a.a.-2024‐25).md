@@ -176,7 +176,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td></td>
 </tr>
 <tr> <th scope="row">05/11/24</th>
-      <td>Exercises and hands-on on the [library FAISS](https://www.pinecone.io/learn/series/faiss/faiss-tutorial/)</td>
+      <td>Exercises and hands-on on the <a href="https://www.pinecone.io/learn/series/faiss/faiss-tutorial/">library FAISS</a></td>
       <td></td>
 </tr>
 <tr> <th scope="row">06/11/24</th>
