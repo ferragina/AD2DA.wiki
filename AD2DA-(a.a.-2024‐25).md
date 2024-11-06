@@ -184,7 +184,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td></td>
 </tr>
 <tr> <th scope="row">11/11/24</th>
-      <td>MIDTERM EXAM </td>
+      <td>MIDTERM EXAM in Sala Seminari EST </td>
       <td></td>
 </tr>
   </tbody>
