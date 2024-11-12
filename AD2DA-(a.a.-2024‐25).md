@@ -187,5 +187,10 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>MIDTERM EXAM in Sala Seminari EST </td>
       <td></td>
 </tr>
+<tr> <th scope="row">12/11/24</th>
+      <td>Integer compression: Variable Bytes and Gamma Code for posting list compression.
+          Kraft inequality and the optimal length of a istantaneous code.</td>
+      <td>Slides: <a href="slides/ic1a.pdf">part 1</a></td>
+</tr>
   </tbody>
 </table>
