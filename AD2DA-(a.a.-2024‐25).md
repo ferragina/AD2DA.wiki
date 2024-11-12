@@ -2,7 +2,7 @@ This is the material for the course "_Algorithms and Data structures for Data-in
 
 ## General Infos
 
-**Teachers**: <a href="https://www.santannapisa.it/en/paolo-ferragina">Paolo Ferragina</a> and <a href="">Giovanni Manzini</a>
+**Teachers**: <a href="https://www.santannapisa.it/en/paolo-ferragina">Paolo Ferragina</a> and <a href="https://pages.di.unipi.it/manzini/">Giovanni Manzini</a>
 
 **CFU:** 9 (first semester). 
 
@@ -10,7 +10,7 @@ This is the material for the course "_Algorithms and Data structures for Data-in
 
 **Language:** English.    
 
-**Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/channel/19%3AO9q8qIxe1smcUr3YbVZI9kI3unDQJ7qv4nOkoymbcy41%40thread.tacv2/General?groupId=65581510-815c-49a3-8c9f-ab8ebf19087d">virtual room</a> of the course.
+**Question time:** Paolo Ferragina: Monday: 15-17, or by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/channel/19%3AO9q8qIxe1smcUr3YbVZI9kI3unDQJ7qv4nOkoymbcy41%40thread.tacv2/General?groupId=65581510-815c-49a3-8c9f-ab8ebf19087d">virtual room</a> of the course. Giovanni Manzini: Tuesday: 15-17, or by appointment.
 
 **News:** about this course will be distributed via a <a href="https://t.me/+pS8ExdytXdMwOGI0">Telegram channel</a>.
 
@@ -188,9 +188,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td></td>
 </tr>
 <tr> <th scope="row">12/11/24</th>
-      <td>Integer compression: Variable Bytes and Gamma Code for posting list compression.
+      <td>Integer compression: Variable Byte and Gamma Code for posting list compression.
           Kraft inequality and the optimal length of a istantaneous code.</td>
-      <td>Slides: <a href="slides/ic1a.pdf">part 1</a></td>
+      <td>Slides: <a href="slides/ic1a.pdf">part 1</a>, <a href="slides/ic1b.pdf">part 2</a></td>
 </tr>
+<tr> <th scope="row">13/11/24</th>
+      <td>Integer compression: Elias delta, Rice, PForDelta, (s,c) dense codes</td>
+      <td>Sect. 11.1, 11.2, 11.3, 11.4</td>
+</tr>
+
+
   </tbody>
 </table>
