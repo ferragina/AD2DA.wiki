@@ -193,8 +193,8 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Slides: <a href="slides/ic1a.pdf">part 1</a>, <a href="slides/ic1b.pdf">part 2</a></td>
 </tr>
 <tr> <th scope="row">13/11/24</th>
-      <td>Integer compression: Elias delta, Rice, PForDelta, (s,c) dense codes</td>
-      <td>Sect. 11.1, 11.2, 11.3, 11.4</td>
+      <td>Integer compression: Elias delta code and Elias-Fano code</td>
+      <td>Sect. 11.1, 11.6</td>
 </tr>
 
 
