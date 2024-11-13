@@ -189,13 +189,19 @@ If students wish to train themselves on the topics of this course, they can sele
 </tr>
 <tr> <th scope="row">12/11/24</th>
       <td>Integer compression: Variable Byte and Gamma Code for posting list compression.
-          Kraft inequality and the optimal length of a istantaneous code.</td>
+          Kraft inequality and the optimal length of an istantaneous code.</td>
       <td>Slides: <a href="slides/ic1a.pdf">part 1</a>, <a href="slides/ic1b.pdf">part 2</a></td>
 </tr>
 <tr> <th scope="row">13/11/24</th>
-      <td>Integer compression: Elias delta code and Elias-Fano code</td>
-      <td>Sect. 11.1, 11.6</td>
+      <td>Integer compression: Elias gamma and delta codes; description, analysis, coding and decoding examples.</td>
+      <td>Sect. 11.1</td>
 </tr>
+
+<tr> <th scope="row">18/11/24</th>
+      <td> </td>
+      <td> </td>
+</tr>
+
 
 
   </tbody>
