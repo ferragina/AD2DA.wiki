@@ -198,9 +198,15 @@ If students wish to train themselves on the topics of this course, they can sele
 </tr>
 
 <tr> <th scope="row">18/11/24</th>
-      <td> </td>
-      <td> </td>
+      <td>Elias-Fano integer representation. Description, space usage analysis, operations Access and NextGEQ</td>
+      <td>Slides: <a href="slides/eliasFano.pdf">Elias-Fano code</a> </td>
 </tr>
+
+<tr> <th scope="row">19/11/24</th>
+      <td>Elias-Fano integer representation:  Python implementation.</td>
+      <td>Code: <a href="code/eliasFano.py">Elias-Fano code</a> </td>
+</tr>
+
 
 
 
