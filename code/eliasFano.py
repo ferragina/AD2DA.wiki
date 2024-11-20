@@ -1,9 +1,11 @@
 import math, random 
 
 # sample implementation of Elias-Fano code
-# use 
-#   random.sample(range(u),n)
-# to randomly select n items in [0,u)
+# Use 
+#   create_set(n,u)
+# to create a set continaing n randomly select 
+# increasing integers in [0,u)
+
 
 # return the bitarrays (represented as strings)
 # L and H associated to the integers in a[]
@@ -78,9 +80,6 @@ def nextGEQ(L,H,ell,x,verbose=True):
   return i, access(L,H,ell,i) 
 
 
-# array in [0,100) for experiments
-x = [0, 24, 29, 30, 38, 51, 54, 61, 86, 99]
-
 
 # --- auxiliary functions
 
@@ -103,16 +102,14 @@ def select(s,d,i):
         return j+1 # +1 because we are 1-based 
   assert False,"Something is wrong"
   
-  
-  
-  
+
 # create a sorted sequence of n values in [0,u)
 def create_set(n,u):
   a = random.sample(range(u),n)
   a.sort()
   return a
   
-# test nextGEQ on a random set  
+# test nextGEQ() function on a random set  
 def test_set(n,u):
   y = create_set(n,u)
   print(y)

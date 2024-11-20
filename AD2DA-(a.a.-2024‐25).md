@@ -199,7 +199,7 @@ If students wish to train themselves on the topics of this course, they can sele
 
 <tr> <th scope="row">18/11/24</th>
       <td>Elias-Fano integer representation. Description, space usage analysis, operations Access and NextGEQ</td>
-      <td>Slides: <a href="slides/eliasFano.pdf">Elias-Fano code</a> </td>
+      <td>Sect. 11.6. Slides: <a href="slides/eliasFano.pdf">Elias-Fano code</a> </td>
 </tr>
 
 <tr> <th scope="row">19/11/24</th>
@@ -207,6 +207,13 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Code: <a href="code/eliasFano.py">Elias-Fano code</a> </td>
 </tr>
 
+<tr> <th scope="row">20/11/24</th>
+      <td>Substring search: suffix tries, suffix trees, suffix arrays.</td>
+      <td> Sect. 10.1, 10.2, 10.3. 
+            Slides: <a href="slides/07_tries_and_suffix_tries_v2_edited.pdf">suffix tries</a>,
+      <a href="slides/08_suffix_trees_v2_edited.pdf">suffix trees</a>,
+      <a href="slides/09_suffix_arrays_v2_edited.pdf">suffix arrays</a>,  </td>
+</tr>
 
 
 
