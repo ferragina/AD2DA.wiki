@@ -215,6 +215,12 @@ If students wish to train themselves on the topics of this course, they can sele
       <a href="slides/09_suffix_arrays_v2_edited.pdf">suffix arrays</a>,  </td>
 </tr>
 
+<tr> <th scope="row">25/11/24</th>
+      <td>Python code for suffix tree construction and search. 
+          Exercise: inding repetitions on suffix Trees</td>
+      <td>Code:  <a href="code/suffixTree.py">Suffix Tree class in Python</td>
+</tr>
+
 
 
   </tbody>
