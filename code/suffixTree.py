@@ -15,15 +15,16 @@ class SuffixTree(object):
       self.out = {}  # outgoing edges; maps characters to nodes
       self.id = SuffixTree.Node.node_count # give unique id to each node
       SuffixTree.Node.node_count += 1
-      # print(self)
     def __repr__(self):
-      return f"id:{self.id:2} depth:{self.depth:2} out:{set(self.out.keys())}, off:{self.off:2} len:{self.ln:2}"
+      return f"depth:{self.depth:2} out:{sorted(self.out.keys())}, off:{self.off:2} len:{self.ln:2}"
   
+  # create the suffix tree for the string t, add $ if necessary
   def __init__(self, t):
     """ Make suffix tree, without suffix links, from t in quadratic time
         and linear space adding one suffix at a time"""
-    t += '$'     # add unique EOS symbol 
-    self.t = t   # save string in istance variable 
+    if t[-1]!='$':    
+      t += '$'     # add unique EOS symbol 
+    self.t = t     # save string in istance variable 
     self.root = self.Node(0, 0, 0)               # create root
     self.root.out[t[0]] = self.Node(len(t), 0, len(t)) # create leaf for while t
     for i in range(1, len(t)):
@@ -109,7 +110,7 @@ class SuffixTree(object):
     """return the string representation of a node of self
        the label is the string in the root to n path, with a -
        marking the begining of the content of the edge leading to n"""
-    return f"id:{n.id:2} depth:{n.depth:2} out:{str(set(n.out.keys()))} "+ \
+    return f"depth:{n.depth:2} out:{str(sorted(n.out.keys()))} "+ \
            f"label:{self.t[-n.depth:-n.ln]}-{self.t[n.off:n.off+n.ln:]}"
 
   # ---- auxiliary recursive functions ----    
@@ -130,31 +131,47 @@ class SuffixTree(object):
   def saLcp(self):
     # Return suffix array and an LCP1 array corresponding to this
     # suffix tree.  self.root is root, self.t is the text.
-    self.minSinceLeaf = 0
-    sa, lcp1 = [], []
+    sa, lcp1 = [], [0]
     def __visit(n):
       if len(n.out) == 0:
         # leaf node, record offset and LCP1 with previous leaf
         sa.append(len(self.t) - n.depth)
-        lcp1.append(self.minSinceLeaf)
-        # reset LCP1 to depth of this leaf
-        self.minSinceLeaf = n.depth
-      # visit children in lexicographical order
-      for c, child in sorted(n.out.items()):
-        __visit(child)
-        # after each child visit, perhaps decrease
-        # minimum-depth-since-last-leaf value
-        self.minSinceLeaf = min(self.minSinceLeaf, n.depth)
+      else:
+        # visit children in lexicographical order
+        first = True
+        for c, child in sorted(n.out.items()):
+          if first: first = False
+          else: lcp1.append(n.depth) 
+          __visit(child)
+    # end of __visit  
     __visit(self.root)
     return sa, lcp1
 
-def show_sa(t,sa,lcp):
+# show SA/LCP and list of sorted suffixes
+def show_saLcp(t,sa,lcp):
+  if t[-1]!='$': 
+    t+='$'   #  add final dollar if needed
   assert len(t) == len(sa)
   for i in range(len(sa)):
     print(f"{sa[i]:2} {lcp[i]:2} {t[sa[i]:]}")
   
+# simple constructionof the BWT from the SA  
+def bwt(t,sa):
+  assert len(t) == len(sa)
+  bwt = "".join([t[sa[i]-1] for i in range(len(sa))])
+  return bwt  
 
-# build suffix tree for abaaba
-st =  SuffixTree('abaaba')
+
+t = "banana~ananas"
+print(f"--- Example ST/SA/LCP array for {t}") 
+# build suffix tree
+st =  SuffixTree(t)
+print("--- starting positions of the occurrences of 'ana' from ST")
+print(st.report_occ("ana"))
+print("--- suffix tree leaves in lexicographoc order");
+st.print_leaves()
+# compute SA and LCP array
 sa, lcp = st.saLcp()
-show_sa(st.t,sa,lcp)
+# show SA/LCP arrays 
+print("--- SA and LCP")
+show_saLcp(st.t,sa,lcp)

@@ -217,9 +217,21 @@ If students wish to train themselves on the topics of this course, they can sele
 
 <tr> <th scope="row">25/11/24</th>
       <td>Python code for suffix tree construction and search. 
-          Exercise: inding repetitions on suffix Trees</td>
-      <td>Code:  <a href="code/suffixTree.py">Suffix Tree class in Python</td>
+          Exercise: finding repetitions on suffix trees</td>
+      <td>Code:  <a href="code/suffixTree.py">Suffix Tree class in Python</a></td>
 </tr>
+
+<tr> <th scope="row">26/11/24</th>
+      <td>SA and LCP array construction from the suffix tree. 
+          Exercise: longest common substring using suffix tree or SA/LCP array</td>
+      <td>Code:  <a href="code/suffixTree.py">Suffix Tree class in Python (method `saLcp`)</a></td>
+</tr>
+
+<tr> <th scope="row">27/11/24</th>
+      <td>The Burrows-Wheeler transform. Computation from the Sa and inversion</td>
+      <td>Code:  <a href="code/bwt.py"></a></td>
+</tr>
+
 
 
 
