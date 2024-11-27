@@ -228,8 +228,9 @@ If students wish to train themselves on the topics of this course, they can sele
 </tr>
 
 <tr> <th scope="row">27/11/24</th>
-      <td>The Burrows-Wheeler transform. Computation from the Sa and inversion</td>
-      <td>Code:  <a href="code/bwt.py"></a></td>
+      <td>The Burrows-Wheeler transform. Computation from the SA and inversion</td>
+      <td>Slides: <a href="slides/BWTindex.pdf">bwt properties</a>,
+            Code:  <a href="code/bwt.py">bwt computation and inversion</a></td>
 </tr>
 
 
