@@ -212,7 +212,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td> Sect. 10.1, 10.2, 10.3. 
             Slides: <a href="slides/07_tries_and_suffix_tries_v2_edited.pdf">suffix tries</a>,
       <a href="slides/08_suffix_trees_v2_edited.pdf">suffix trees</a>,
-      <a href="slides/09_suffix_arrays_v2_edited.pdf">suffix arrays</a>,  </td>
+      <a href="slides/09_suffix_arrays_v2_edited.pdf">suffix arrays</a>  </td>
 </tr>
 
 <tr> <th scope="row">25/11/24</th>
@@ -233,6 +233,11 @@ If students wish to train themselves on the topics of this course, they can sele
             Code:  <a href="code/bwt.py">bwt computation and inversion</a></td>
 </tr>
 
+<tr> <th scope="row">3/12/24</th>
+      <td>FM-index</td>
+      <td>Sect. 14.5. Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">BWT and FM-index</a>
+            </td>
+</tr>
 
 
 
