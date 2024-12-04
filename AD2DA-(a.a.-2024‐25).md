@@ -239,6 +239,17 @@ If students wish to train themselves on the topics of this course, they can sele
             </td>
 </tr>
 
+<tr> <th scope="row">4/12/24</th>
+      <td>Wavelet Trees</td>
+      <td>Sect. 14.5. Slides: <a href="slides/WaveletIntro.pdf">Introduction to Wavelet Trees</a>,
+            <a href="slides/WT_rangeq.pdf">Range queries on Wavelet Trees</a>,
+      </td>
+</tr>
+
+<tr> <th scope="row">6/12/24</th>
+      <td>Exercises on FM-indices and Wavelet Trees</td>
+      <td> </td>
+</tr>
 
 
   </tbody>
