@@ -43,7 +43,7 @@ Which is the LCP array of the string  aaa...aa$ ($n$ a's in total)?
 
 ### Longest common substring 
 
-Show how to compute in linear time the lexicographically smaller longest common substring between S and T, using the suffix tree for the string S#T$.
+Show how to compute in linear time the lexicographically smaller longest common substring between S and T, using the suffix tree for the string S#T$. Next, show how to solve the problem still in linear time using the Suffix Aray and LCP array  of S#T$.
 
 
 ## BWT, FM-index and Wavelet trees
