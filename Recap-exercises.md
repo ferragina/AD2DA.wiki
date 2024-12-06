@@ -11,32 +11,38 @@ Suppose that an integer sequence contains the values
 
 Estimate the cost of computing the variable byte encoding using 8-bit blocks (7 data + 1 continuation) or 4-bit blocks (3 data + 1 continuation).
 
+
 ### Gamma encoding
 
 Which are the smallest and the largest integer representable with a Gamma code of 17 bits?
 
 
+### Delta encoding
 
-### Delta encoding 1
+* Decode the sequence $(10)^{15}$ (30 bits in total)
 
-Decode the sequence $(10)^{15}$
+* Which is the first value obtained by delta-decoding the sequence $1^7 0^{70} 1^{7} \cdots$
 
-### Delta encoding 2
+### Elias-Fano encoding 
 
-Which is the first value obtained by delta-decoding the sequence $1^7 0^{70} 1^{7} \cdots$
-
-### Elias-Fano encoding 1
-
-The Elias-Fano coding of a sequence of integers in [0,100] is 
+* The Elias-Fano coding of a sequence of integers in [0,100] is 
 L = `00000000100001100011`, H= `11100010`. Which is the largest integer in the sequence? 
 
-### Elias-Fano encoding 2
-
-Find a sequence of 4 increasing integers, whose Elias-Fano encoding returns an array $L$ of all 0's
+* Find a sequence of 4 increasing integers, whose Elias-Fano encoding returns an array $L$ of all 0's
 
 
+## Suffix tree, suffix array, LCP array
 
-## BWT and FM-index
+### Suffix tree
+
+How many nodes are there in the suffix tree of `abcd$`. Justify your answer.  
+
+### LCP array
+
+Which is the LCP array of the string  aaa...aa$ ($n$ a's in total)?
+
+
+## BWT, FM-index and Wavelet trees
 
 ### FM-index space usage
 
@@ -66,10 +72,9 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 2. prove that L cannot start with `BAA`
 
 
-## Wavelet trees
 
-### WT count operation
+### Wavelet trees
 
-Consider a balanced WT of height 4 storing a sequence of n integers in the range [0,15]. Describe a procedure for counting the number of elements in the sequence greater of equal to 5 using a single tree traversal. 
+* Consider a balanced WT of height 4 storing a sequence of n integers in the range [0,15]. Describe a procedure for *counting* the number of elements in the sequence greater of equal to 5, using a single tree traversal. 
 
-
+* Using Kraft inequality, prove that there cannot a wavelet tree with 5 leaves at depth respectively 1, 2, 3, 3, 3.
