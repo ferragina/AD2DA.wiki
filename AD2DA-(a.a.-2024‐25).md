@@ -51,7 +51,7 @@ The theoretical lectures will be complemented by some hands-on experience in cod
   * Three fundamental tools: sorting, permuting, and sampling.
   * Key-value stores: From basic to advanced hash tables and tries. 
   * Textual search engines: compressing and accessing posting lists (integer sequences) and text collections. Deduplicating similar/equal texts, clustering text collections.
-  * Bio-Informatics engines: compressing and indexing arbitrary text for substring search, exact or approximate.
+  * Bio-Informatics engines: compressing and indexing arbitrary text for exact substring search.
   * Vector DBs: nearest neighbor search, hamming, or Euclidean distance. 
   * Advanced storage: Streaming and random access to compressed raw files, time series, and (labeled) graphs.
 
@@ -199,7 +199,7 @@ If students wish to train themselves on the topics of this course, they can sele
 
 <tr> <th scope="row">18/11/24</th>
       <td>Elias-Fano integer representation. Description, space usage analysis, operations Access and NextGEQ</td>
-      <td>Sect. 11.6. Slides: <a href="slides/eliasFano.pdf">Elias-Fano code</a> </td>
+      <td>Sects. 11.6 and 15.1.2. Slides: <a href="slides/eliasFano.pdf">Elias-Fano code</a> </td>
 </tr>
 
 <tr> <th scope="row">19/11/24</th>
@@ -248,6 +248,16 @@ If students wish to train themselves on the topics of this course, they can sele
 
 <tr> <th scope="row">6/12/24</th>
       <td>Exercises on FM-indices and Wavelet Trees</td>
+      <td> </td>
+</tr>
+
+<tr> <th scope="row">9/12/24</th>
+      <td>Exercises on the topics in the second part of the course</td>
+      <td> </td>
+</tr>
+
+<tr> <th scope="row">11/12/24</th>
+      <td>Final exam (sala riunioni ovest)</td>
       <td> </td>
 </tr>
 
