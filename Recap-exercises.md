@@ -41,6 +41,10 @@ How many nodes are there in the suffix tree of `abcd$`. Justify your answer.
 
 Which is the LCP array of the string  aaa...aa$ ($n$ a's in total)?
 
+### Longest common substring 
+
+Show how to compute in linear time the lexicographically smaller longest common substring between S and T, using the suffix tree for the string S#T$.
+
 
 ## BWT, FM-index and Wavelet trees
 
