@@ -1,0 +1,60 @@
+### FM-index space usage
+
+Suppose we want to build an FM-index for a sequence of length $2^{32}$ over an alphabet of size 4, so that each character can be represented with two bits. 
+
+To represent the column $L$ and support rank operations over it, we consider the following two strategies:
+
+1. As in Ben Langmead slides, store $L$ and a sample of the rank values for each alphabet symbol, sampling one position every 512. 
+
+2. Use a wavelet tree in which in each node the rank1 operation is supported using a 25% overhead over the plain bit array.
+
+Compare the space usage and running time of the two solutions. More in general, for which alphabet sizes the Wavelet tree approach is using less space than the sampling approach?
+
+*Hint:* Strategy 1 takes $2|L|$ bits for $L$, and $|L|/512$ times 4 (the alphabet size), times 32 (bits for each sample) bits for the sampled rank values. 
+
+
+
+### FM-index locate operation
+
+Let `gsysnss.mm..isi$siih` denote the BWT of an unknown string (note `$` < `.` < any other char). In addition to the BWT, the index stores  the positions of the suffix array entries which are multiple of 5 (counting from 0): sa[8]=5, sa[14]=10, sa[15]=0, sa[16]=15. 
+
+Using the backward search procedure, we find that the pattern `miss` appears twice, in rows 10 and 11 of the rotations matrix. Describe the steps required for computing the position of the two occurrences in the indexed texts, and in particular detail with rank operations over the BWT are required for the computation.
+
+
+### WT count operation
+
+Consider a balanced WT of height 3 storing a sequence of n integers in the range -0,7]. Describe a procedure for counting the number of elements in the sequence greater of equal to 5 using a single tree traversal. 
+
+
+### Invalid BWTs
+
+Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.  
+
+1. prove that it cannot be L[0] = `$`
+2. prove that L cannot start with `BAA`
+
+### Variable bytes encoding
+
+Suppose that an integer sequence contains the values
+
+ *7* (200 times)
+ *22* (100 times)
+ *64* (50 times)
+ *250* (20 times)
+
+Estimate the cost of computing the variable byte encoding using 8-bit blocks (7 data + 1 continuation) or 4-bit blocks (3 data + 1 continuation).
+
+### Gamma encoding
+
+Which are the smallest and the largest integer representable with a Gamma code of 17 bits?
+
+### Delta encoding 
+
+Which is the first value obtained by delta-decoding the sequence $1^7 0^{70} 1^{7} \cdots$
+
+
+### Elias Fano encoding
+
+The Elias-Fano coding of a sequence of integers in [0,100] is 
+L = `00000000100001100011`, H= `11100010`. Which is the largest integer in the sequence? 
+
