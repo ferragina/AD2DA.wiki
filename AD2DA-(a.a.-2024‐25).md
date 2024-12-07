@@ -242,7 +242,7 @@ If students wish to train themselves on the topics of this course, they can sele
 <tr> <th scope="row">4/12/24</th>
       <td>Wavelet Trees</td>
       <td>Sect. 14.5. Slides: <a href="slides/WaveletIntro.pdf">Introduction to Wavelet Trees</a>,
-            <a href="slides/WT_rangeq.pdf">Range queries on Wavelet Trees</a>,
+            <a href="slides/WT_rangeq.pdf">Range queries on Wavelet Trees</a>
       </td>
 </tr>
 
@@ -256,8 +256,8 @@ If students wish to train themselves on the topics of this course, they can sele
       <td> </td>
 </tr>
 
-<tr> <th scope="row">11/12/24</th>
-      <td>Final exam (sala riunioni ovest)</td>
+<tr> <th scope="row">??/12/24</th>
+      <td>Final exam</td>
       <td> </td>
 </tr>
 
