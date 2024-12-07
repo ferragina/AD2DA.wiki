@@ -1,37 +1,47 @@
 import math, random 
 
 # sample implementation of Elias-Fano code
-# Use 
+# Use
+#  ef_build(a,u,verbose)
+# to compute the Elisa-Fano representation 
+# of the integers in a (must be increasing an non -negative). 
+# u is an upper bound to the max of a, if not given we set u=max(a)+1  
+# 
+# For testing purposes:
 #   create_set(n,u)
-# to create a set continaing n randomly select 
+# create a set containing n randomly selected 
 # increasing integers in [0,u)
 
 
 # return the bitarrays (represented as strings)
 # L and H associated to the integers in a[]
-def ef_build(a,verbose=True):
+def ef_build(a,u = -1, verbose=False):
   assert len(a)>0
-  u = 1 + max(a)
+  if u<0:
+    u = 1 + max(a)
+  else: 
+    assert u > max(a), "Invalid u parameter"   
   n = len(a)
   log_u = bits(u)
   ell = int(math.ceil(math.log(u/n,2)))
-  buckets = 2**(log_u-ell)
+  # number of necessary buckets 
+  buckets = math.ceil(u/(2**ell))
   print(f"n={n}, u={u}, log(u)={log_u}, ell={ell}, #buckets={buckets}")
   # for debug purposes print binary representation of input
   if verbose:
-    print(list2bin(a,log_u))
-  # compute L bitvector with ell less significat bits
+    print("Binary representation:\n  ",list2bin(a,log_u))
+  # compute L bitvector with ell less significant bits
   # of each entry
   Llist = [ dec2bin(i%(2**ell),ell) for i in a]
   if verbose:
-    print(Llist) 
+    print("Less significant bits:\n  ",Llist) 
   # compute L
   L = "".join(Llist)
   assert(len(L)==n*ell)
   # compute bucket id for each value
   Hvalues = [i >> ell for i in a] # i//(2**ell)
   if verbose:
-    print(Hvalues)
+    print("Bucket ids:\n  ", Hvalues)
   # build H using array count() method
   H = ""
   for i in range(buckets):

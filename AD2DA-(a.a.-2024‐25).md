@@ -242,7 +242,7 @@ If students wish to train themselves on the topics of this course, they can sele
 <tr> <th scope="row">4/12/24</th>
       <td>Wavelet Trees</td>
       <td>Sect. 14.5. Slides: <a href="slides/WaveletIntro.pdf">Introduction to Wavelet Trees</a>,
-            <a href="slides/WT_rangeq.pdf">Range queries on Wavelet Trees</a>
+            <a href="slides/WT_rangeq.pdf">Wavelet Trees for integer sequences</a>
       </td>
 </tr>
 
@@ -252,7 +252,7 @@ If students wish to train themselves on the topics of this course, they can sele
 </tr>
 
 <tr> <th scope="row">9/12/24</th>
-      <td>Exercises on the topics in the second part of the course</td>
+      <td>Exercises on the topics of the second part of the course</td>
       <td> </td>
 </tr>
 
