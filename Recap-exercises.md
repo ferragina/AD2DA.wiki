@@ -86,6 +86,8 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 
 * Consider a balanced WT of height 4 storing a sequence of n integers in the range [0,15]. Describe a procedure for *counting* the number of elements in the sequence greater of equal to 5, using a single tree traversal. 
 
+* Si disegni la forma di un Wavelet Tree per gli interi 1,2,3,4,5, in cui il cammino dalla radice alla foglia che rappresenta l'intero *i* contenga la stringa $\gamma(i)$
+ 
 * Using Kraft inequality, prove that there cannot a wavelet tree with 5 leaves at depth respectively 1, 2, 3, 3, 3.
 
 * Estimate the extra space of a wavelet tree in which the binary rank operation is computed splitting the inputs in blocks of size 512 and for each block using a block count of size 64 and 7 mini-block counts of 9 bits each. Which is the size of a mini-block? 
