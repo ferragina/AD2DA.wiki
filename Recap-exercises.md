@@ -70,7 +70,7 @@ Using the backward search procedure, we find that the pattern `miss` appears twi
 
 ### FM-index locate space
 
-Estimate the total size usage of the sampled Suffix Array for a 4GB text over an alphabet of size 4, assuming that in order to locate a position of an occurrence we want to execute at most 32 LF-steps. Which is the answer if the alphabet has size 16?
+Estimate the total size usage of the sampled Suffix Array for a 4GB text over an alphabet of size 4, assuming that in order to locate a position of an occurrence we want to execute at most 32 applications of the LF-map. Which is the answer if the alphabet has size 16?
 
 
 ### Invalid BWTs
@@ -86,11 +86,11 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 
 * Consider a balanced WT of height 4 storing a sequence of n integers in the range [0,15]. Describe a procedure for *counting* the number of elements in the sequence greater of equal to 5, using a single tree traversal. 
 
-* Si disegni la forma di un Wavelet Tree per gli interi 1,2,3,4,5, in cui il cammino dalla radice alla foglia che rappresenta l'intero *i* contenga la stringa $\gamma(i)$
+* Draw the shape of a Wavelet Tree for the integers 1,2,3,4,5, in which the root to leaf path for integer $i$, $i=1,\ldots,5$ has length at most equal to the length of the binary string $\gamma(i)$
  
-* Using Kraft inequality, prove that there cannot a wavelet tree with 5 leaves at depth respectively 1, 2, 3, 3, 3.
+* Using Kraft inequality, prove that there cannot be a wavelet tree with 5 leaves at depth respectively 1, 2, 3, 3, 3.
 
-* Estimate the extra space of a wavelet tree in which the binary rank operation is computed splitting the inputs in blocks of size 512 and for each block using a block count of size 64 and 7 mini-block counts of 9 bits each. Which is the size of a mini-block? 
+* Estimate the extra space of a wavelet tree in which the binary rank operation is supported splitting the inputs in blocks of size 512 and for each block using a block count of size 64 and 7 mini-block counts of 9 bits each. Which is the size of a mini-block? 
 
 * The `popcount` operation computes in constant time the number of `1`s in a 64 bit integer. Which is the fastest way to compute the number of `1`s among the first 20 bits of an integer?
 
