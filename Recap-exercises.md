@@ -21,7 +21,7 @@ Which are the smallest and the largest integer representable with a Gamma code o
 
 * Decode the sequence $(10)^{15}$ (30 bits in total)
 
-* Which is the first value obtained by delta-decoding the sequence $1^7 0^{70} 1^{7} \cdots$
+* Which is the first value obtained by delta-decoding the sequence $1^6 0^{66} 1^{6} \cdots$
 
 ### Elias-Fano encoding 
 
@@ -68,6 +68,11 @@ Let `gsysnss.mm..isi$siih` denote the BWT of an unknown string (note `$` < `.` <
 
 Using the backward search procedure, we find that the pattern `miss` appears twice, in rows 10 and 11 of the rotations matrix. Describe the steps required for computing the position of the two occurrences in the indexed texts, and in particular detail with rank operations over the BWT are required for the computation.
 
+### FM-index locate space
+
+Estimate the total size usage of the sampled Suffix Array for a 4GB text over an alphabet of size 4, assuming that in order to locate a position of an occurrence we want to execute at most 32 LF-steps. Which is the answer if the alphabet has size 16?
+
+
 ### Invalid BWTs
 
 Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.  
@@ -82,3 +87,13 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 * Consider a balanced WT of height 4 storing a sequence of n integers in the range [0,15]. Describe a procedure for *counting* the number of elements in the sequence greater of equal to 5, using a single tree traversal. 
 
 * Using Kraft inequality, prove that there cannot a wavelet tree with 5 leaves at depth respectively 1, 2, 3, 3, 3.
+
+* Estimate the extra space of a wavelet tree in which the binary rank operation is computed splitting the inputs in blocks of size 512 and for each block using a block count of size 64 and 7 mini-block counts of 9 bits each. Which is the size of a mini-block? 
+
+* The `popcount` operation computes in constant time the number of `1`s in a 64 bit integer. Which is the fastest way to compute the number of `1`s among the first 20 bits of an integer?
+
+ 
+
+
+
+
