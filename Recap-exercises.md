@@ -84,15 +84,15 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 
 ### Wavelet trees
 
-* Consider a balanced WT of height 4 storing a sequence of n integers in the range [0,15]. Describe a procedure for *counting* the number of elements in the sequence greater of equal to 5, using a single tree traversal. 
+* Consider a balanced WT of height 4 storing a sequence of n integers in the range [0,15]. Describe a procedure for *counting* the number of elements in the sequence greater of equal to 5, using a single tree traversal. Generalize replacing 5 with an arbitrary integer between 0 and 15. 
 
-* Draw the shape of a Wavelet Tree for the integers 1,2,3,4,5, in which the root to leaf path for integer $i$, $i=1,\ldots,5$ has length at most equal to the length of the binary string $\gamma(i)$
+* Draw the shape of a Wavelet Tree for the integers 1,2,3,4,5, in which the root-to-leaf path for integer $i$, $i=1,\ldots,5$ has length at most equal to the length of the binary string $\gamma(i)$
  
 * Using Kraft inequality, prove that there cannot be a wavelet tree with 5 leaves at depth respectively 1, 2, 3, 3, 3.
 
 * Estimate the extra space of a wavelet tree in which the binary rank operation is supported splitting the inputs in blocks of size 512 and for each block using a block count of size 64 and 7 mini-block counts of 9 bits each. Which is the size of a mini-block? 
 
-* The `popcount` operation computes in constant time the number of `1`s in a 64 bit integer. Which is the fastest way to compute the number of `1`s among the first 20 bits of an integer?
+* The `popcount` operation computes in constant time the number of 1's in a 64 bit integer. Which is the fastest way to compute the number of  1's among the first 20 bits of an integer?
 
  
 
