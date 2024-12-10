@@ -256,11 +256,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td> </td>
 </tr>
 
-<tr> <th scope="row">??/12/24</th>
-      <td>Final exam</td>
+<tr> <th scope="row">10/12/24</th>
+      <td>Exercises on the topics of the second part of the course</td>
       <td> </td>
 </tr>
 
+<tr> <th scope="row">13/12/24</th>
+      <td>Final exam at 11 AM in <b>room L1</b></td>
+      <td> </td>
+</tr>
 
-  </tbody>
+</tbody>
 </table>
