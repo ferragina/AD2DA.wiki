@@ -1,4 +1,4 @@
-This is the material for the course "_Algorithms and Data structures for Data-intensive Applications_", taught in the master program in [Informatics for Digital Health](https://didattica.di.unipi.it/en/master-programme-in-informatics-for-digital-health/), held at the Department of Computer Science of the University of Pisa.
+This is the material for the course "_Algorithms and Data structures for Data-intensive Applications_", taught in the master's program in [Informatics for Digital Health](https://didattica.di.unipi.it/en/master-programme-in-informatics-for-digital-health/), held at the Department of Computer Science of the University of Pisa.
 
 ## General Infos
 
@@ -10,7 +10,7 @@ This is the material for the course "_Algorithms and Data structures for Data-in
 
 **Language:** English.    
 
-**Question time:** Paolo Ferragina: by appointment (also in video-conferencing through the <a href="">virtual room</a> of the course). Giovanni Manzini: TBA, or by appointment.
+**Question time:** Paolo Ferragina: by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/team/19%3AW26jMp_zdCaL9PGqP-_bqMXPkzibkK10BofDMaFRMRc1%40thread.tacv2/conversations?groupId=96e635b5-26a7-421f-862f-f1d2f500b85e&tenantId=c7456b31-a220-47f5-be52-473828670aa1">virtual room</a> of the course). Giovanni Manzini: TBA, or by appointment.
 
 **News:** about this course will be distributed via a <a href="">Telegram channel</a>.
 
