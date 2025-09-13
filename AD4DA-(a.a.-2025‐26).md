@@ -12,7 +12,7 @@ This is the material for the course "_Algorithms and Data structures for Data-in
 
 **Question time:** Paolo Ferragina: by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/team/19%3AW26jMp_zdCaL9PGqP-_bqMXPkzibkK10BofDMaFRMRc1%40thread.tacv2/conversations?groupId=96e635b5-26a7-421f-862f-f1d2f500b85e&tenantId=c7456b31-a220-47f5-be52-473828670aa1">virtual room</a> of the course). Giovanni Manzini: TBA, or by appointment.
 
-**News:** about this course will be distributed via a <a href="">Telegram channel</a>.
+**News:** about this course will be distributed via a <a href="https://t.me/+s262EhpBGlsyZDM0">Telegram channel</a>.
 
 **Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="https://unimap.unipi.it/registri/dettregistriNEW.php?re=11081721::::&ri=9142">official registro</a>.
 
@@ -34,7 +34,7 @@ The first (exercises) and the second (theory questions) parts of the exam can be
 
 The goal of this course is to enrich and strengthen the knowledge about basic algorithms and data structures, learned in undergraduate courses, with further models, methodologies, tools, and techniques to design, analyze, experiment, and improve solutions for managing massive datasets of multimodal types: integer, string, vector, text, time series, and (labeled) graph.
 
-These knowledge and skills constitute the building blocks upon which Big Data platforms and applications are built (e.g., key-value stores, graph DBs, vector DBs, Transformers, …), so this theoretical part will provide students with the “methodological toolbox” for designing and evaluating their big data solutions, and for choosing the right library to adopt for their implementation.
+This knowledge and skills constitute the building blocks upon which Big Data platforms and applications are built (e.g., key-value stores, graph DBs, vector DBs, Transformers, …), so this theoretical part will provide students with the “methodological toolbox” for designing and evaluating their big data solutions, and for choosing the right library to adopt for their implementation.
 
 The theoretical lectures will be complemented by some hands-on experience in coding with relevant programming libraries that offer the above-mentioned building blocks. The course provides most of the algorithmic prerequisites for the other courses of this master’s degree. 
 
