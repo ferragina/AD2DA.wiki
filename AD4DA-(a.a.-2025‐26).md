@@ -93,4 +93,9 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>No lecture because rooms were not accessible. </td>
       <td></td>
     </tr>
+    <tr>
+      <th scope="row">23/09/25</th>
+      <td>The structure of a (Web) search engine: crawler, indexer, retriever, ranker. Inverted list: dictionary + posting lists, with examples. List intersection: merge-based approach, binary-search-based approach, mutual partitioning, and two-level intersection. </td>
+      <td></td>
+    </tr>
 </table>
