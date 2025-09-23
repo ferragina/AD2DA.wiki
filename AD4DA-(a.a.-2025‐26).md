@@ -98,4 +98,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>The structure of a (Web) search engine: crawler, indexer, retriever, ranker. Inverted list: dictionary + posting lists, with examples. List intersection: merge-based approach, binary-search-based approach, mutual partitioning, and two-level intersection. </td>
       <td>Chap. 6</td>
     </tr>
+    <tr>
+      <th scope="row">24/09/25</th>
+      <td>Uncompacted trie and compacted trie, implementation with hash tables, and analysis of time and space. How to index a dictionary of variable-length strings: (compacted) tries, Patricia trie, and two-level indexing with Front coding.</td>
+      <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
+    </tr>
+
+
 </table>
