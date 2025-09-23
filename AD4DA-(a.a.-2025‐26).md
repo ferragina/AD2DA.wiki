@@ -90,7 +90,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">22/09/25</th>
-      <td>Not given because lecture rooms were not accessible. </td>
+      <td>No lecture because rooms were not accessible. </td>
       <td></td>
     </tr>
 </table>
