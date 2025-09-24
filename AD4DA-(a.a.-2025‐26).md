@@ -100,7 +100,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">24/09/25</th>
-      <td>Uncompacted trie and compacted trie, implementation with hash tables, and analysis of time and space. How to index a dictionary of variable-length strings: (compacted) tries, Patricia trie, and two-level indexing with Front coding.</td>
+      <td>Uncompacted trie and compacted trie, implementation with hash tables, and analysis of time and space. How to index a dictionary of variable-length strings: (un)compacted tries, and two-level indexing with Front coding. Exercise on two-level indexing.</td>
       <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
     </tr>
 
