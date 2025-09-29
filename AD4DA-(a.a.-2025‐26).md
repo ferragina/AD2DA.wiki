@@ -103,6 +103,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Uncompacted trie and compacted trie, implementation with hash tables, and analysis of time and space. How to index a dictionary of variable-length strings: (un)compacted tries, and two-level indexing with Front coding. Exercise on two-level indexing.</td>
       <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
     </tr>
+    <tr>
+      <th scope="row">29/09/25</th>
+      <td>Patricia Trie and its use in the two-level indexing scheme. Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, cosine similarity and its computation via Inverted Lists. Some approaches to speed up the computation of the "best" documents for a query.</td>
+      <td>Sect. 9.5. <a href="https://www.dropbox.com/scl/fi/hcdmyhgbkl0g4c7kxmgog/TF-IDF.ppt?rlkey=2kpvc7jn3h1nvsguuxcy3gdck&dl=0">Slides</a></td>
+    </tr>
 
 
 </table>
