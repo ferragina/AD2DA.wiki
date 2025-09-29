@@ -105,9 +105,18 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">29/09/25</th>
-      <td>Patricia Trie and its use in the two-level indexing scheme. Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, cosine similarity and its computation via Inverted Lists. Some approaches to speed up the computation of the "best" documents for a query.</td>
+      <td>Patricia Trie and its use in the two-level indexing scheme. Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, cosine similarity and its computation via Inverted Lists.</td>
       <td>Sect. 9.5. <a href="https://www.dropbox.com/scl/fi/hcdmyhgbkl0g4c7kxmgog/TF-IDF.ppt?rlkey=2kpvc7jn3h1nvsguuxcy3gdck&dl=0">Slides</a></td>
     </tr>
-
+    <tr>
+      <th scope="row">30/09/25</th>
+      <td>Some approaches to speed up the computation of the "best" documents for a query. Auto-completion search in a dictionary of strings.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <th scope="row">01/10/25</th>
+      <td>Exercises on two-level indexing (with Patricia Trie and Front coding), and on TF-IDF. </td>
+      <td></td>
+    </tr>
 
 </table>
