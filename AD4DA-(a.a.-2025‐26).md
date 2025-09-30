@@ -110,12 +110,12 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">30/09/25</th>
-      <td>Some approaches to speed up the computation of the "best" documents for a query. Auto-completion search in a dictionary of strings.</td>
+      <td>Some approaches to speed up the computation of the "best" documents for a query. Auto-completion search in a dictionary of strings. Exercises on two-level indexing (with Patricia Trie and Front coding), and on TF-IDF.</td>
       <td></td>
     </tr>
     <tr>
       <th scope="row">01/10/25</th>
-      <td>Exercises on two-level indexing (with Patricia Trie and Front coding), and on TF-IDF. </td>
+      <td> </td>
       <td></td>
     </tr>
 
