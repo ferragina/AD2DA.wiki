@@ -115,7 +115,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">01/10/25</th>
-      <td> </td>
+      <td>How to implement e-errors search via dynamic programming. The case of (weighted) edit distance. On the overlap distance and k-grams, and how to use them to approximate the edit distance. An example of overlap distance calculation on a dictionary of strings. </td>
       <td></td>
     </tr>
 
