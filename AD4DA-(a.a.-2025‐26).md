@@ -118,5 +118,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>The problem of searching strings with e-errors in a dictionary. The case of (weighted) edit distance and the use of Dynamic Programming, with its time and space complexity. On the overlap distance and k-grams, and how to use them to approximate the edit distance. An example of overlap distance calculation on a dictionary of strings. </td>
       <td></td>
     </tr>
+    <tr>
+      <th scope="row">06/10/25</th>
+      <td>An example of a hybrid search engine and retrieval augmented generation, via Weaviate. On creating a text-based search engine using the well-known vector database Weaviate. Specifically, we focused on indexing and querying a textual collection and performing pure textual queries with bm25, vectorized queries with text-embedding models, and hybrid queries. A sketch of a RAG via Weaviate.</td>
+      <td><a href="https://github.com/LorenzoBellomo/InformationRetrieval/blob/main/notebooks/4_SearchEngineWeaviate.ipynb">Notebook</a> and talk by Lorenzo Bellomo</td>
+    </tr>
+
 
 </table>
