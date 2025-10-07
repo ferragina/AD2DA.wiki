@@ -123,7 +123,6 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>An example of a hybrid search engine and retrieval augmented generation, via Weaviate. On creating a text-based search engine using the well-known vector database Weaviate. Specifically, we focused on indexing and querying a textual collection and performing pure textual queries with bm25, vectorized queries with text-embedding models, and hybrid queries. A sketch of a RAG via Weaviate.</td>
       <td><a href="https://github.com/LorenzoBellomo/InformationRetrieval/blob/main/notebooks/4_SearchEngineWeaviate.ipynb">Notebook</a> and talk by Lorenzo Bellomo</td>
     </tr>
-
     <tr>
       <th scope="row">07/10/25</th>
       <td>Sorting atomic items. Lower bound for the comparison model. Quicksort: strategies for pivot selection, binary and ternary partition.</td>
@@ -135,6 +134,4 @@ If students wish to train themselves on the topics of this course, they can sele
           Sorting strings: definition of the problem and lower bounds. Multi-key Quicksort and ternary search trees.</td>
       <td>Sect. 5.3, 7.1, 7.3</td>
     </tr>
-
-
 </table>
