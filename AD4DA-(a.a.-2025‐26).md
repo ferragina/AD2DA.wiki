@@ -124,5 +124,17 @@ If students wish to train themselves on the topics of this course, they can sele
       <td><a href="https://github.com/LorenzoBellomo/InformationRetrieval/blob/main/notebooks/4_SearchEngineWeaviate.ipynb">Notebook</a> and talk by Lorenzo Bellomo</td>
     </tr>
 
+    <tr>
+      <th scope="row">07/10/25</th>
+      <td>Sorting atomic items. Lower bound for the comparison model. Quicksort: strategies for pivot selection, binary and ternary partition.</td>
+      <td>Sect. 5.2, 5.3</td>
+    </tr>
+    <tr>
+      <th scope="row">08/10/25</th>
+      <td>Analysis of Quicksort with random pivot selection. Bounding the stack space usage. 
+          Sorting strings: definition of the problem and lower bounds. Multi-key Quicksort and ternary search trees.</td>
+      <td>Sect. 5.3, 7.1, 7.3</td>
+    </tr>
+
 
 </table>
