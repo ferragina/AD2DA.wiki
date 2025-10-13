@@ -132,12 +132,12 @@ If students wish to train themselves on the topics of this course, they can sele
       <th scope="row">08/10/25</th>
       <td>Analysis of Quicksort with random pivot selection. Bounding the stack space usage. 
           Sorting strings: definition of the problem and lower bounds. </td>
-      <td>Sect. 5.3, 7.1, 7.3</td>
+      <td>Sect. 5.3, chap. 7</td>
     </tr>
     <tr>
       <th scope="row">13/10/25</th>
-      <td>Sorting strings: LSD and MSD radix sort. Multi-key Quicksort and ternary search trees.</td>
-      <td>Sect. 5.3, 7.1, 7.3</td>
+      <td>Sorting strings: LSD and MSD radix sort. Multi-key Quicksort and ternary search trees. Proof of correctness. Analysis and comparison of their time complexities.</td>
+      <td>Chap. 7</td>
     </tr>
 
 </table>
