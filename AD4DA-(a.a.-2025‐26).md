@@ -145,7 +145,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td><a href="https://www.dropbox.com/scl/fi/ebhfx4wnzo0drhd9fk4qw/Lect-04-LSH-technique-and-dedup.pptx?rlkey=jjzi6r5dgfq3012jg3dtxn4q1&e=1&dl=0">Slides</a></td>
     </tr>
     <tr>
-      <th scope="row">14/10/25</th>
+      <th scope="row">15/10/25</th>
       <td>Locality sensitive hashing: the case of documents; singling, Jaccard similarity and its sketches, with their probabilistic analysis. </td>
       <td></td>
     </tr>
