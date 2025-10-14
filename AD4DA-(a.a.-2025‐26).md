@@ -146,7 +146,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">15/10/25</th>
-      <td>Locality sensitive hashing: the case of documents; singling, Jaccard similarity and its sketches, with their probabilistic analysis. </td>
+      <td>Exact and near duplicate matches in documents. Locality sensitive hashing: the case of documents; shingling, Jaccard similarity and its sketches, with their probabilistic analysis. </td>
       <td></td>
     </tr>
 </table>
