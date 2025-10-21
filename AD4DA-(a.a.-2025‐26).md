@@ -149,4 +149,17 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Exact and near duplicate matches in documents. Locality sensitive hashing: the case of documents; shingling, Jaccard similarity and its sketches, with their probabilistic analysis. </td>
       <td></td>
     </tr>
+    <tr>
+      <th scope="row">20/10/25</th>
+      <td>The Dictionary problem: Direct-Address Tables, Hash tables with chaining, results for simple uniform hashing. 
+          Universal Hashing (1).</td>
+      <td>Sects 8.1, 8.2, 8.3</td>
+    </tr>
+    <tr>
+      <th scope="row">21/10/25</th>
+      <td>Universal Hashing (2). Universal hash functions. Power of 2 choices. Cuckoo Hashing (1).</td>
+      <td>Sects 8.3 (no proof of Theorem 8.3), 8.5</td>
+    </tr>
+
+
 </table>
