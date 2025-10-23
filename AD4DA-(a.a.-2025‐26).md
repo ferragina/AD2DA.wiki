@@ -126,13 +126,13 @@ If students wish to train themselves on the topics of this course, they can sele
     <tr>
       <th scope="row">07/10/25</th>
       <td>Sorting atomic items. Lower bound for the comparison model. Quicksort: strategies for pivot selection, binary and ternary partition.</td>
-      <td>Sect. 5.2, 5.3</td>
+      <td>Sects. 5.2, 5.3</td>
     </tr>
     <tr>
       <th scope="row">08/10/25</th>
       <td>Analysis of Quicksort with random pivot selection. Bounding the stack space usage. 
           Sorting strings: definition of the problem and lower bounds. </td>
-      <td>Sect. 5.3, chap. 7</td>
+      <td>Sect. 5.3, Chap. 7</td>
     </tr>
     <tr>
       <th scope="row">13/10/25</th>
@@ -159,6 +159,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <th scope="row">21/10/25</th>
       <td>Universal Hashing (2). Universal hash functions. Power of 2 choices. Cuckoo Hashing (1).</td>
       <td>Sects 8.3 (no proof of Theorem 8.3), 8.5</td>
+    </tr>
+    <tr>
+      <th scope="row">22/10/25</th>
+      <td>Cuckoo Hashing (2), Order Preserving Minimal Perfect Hashing (1)</td>
+      <td>Sects 8.5, 8.6</td>
     </tr>
 
 
