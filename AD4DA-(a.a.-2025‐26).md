@@ -165,6 +165,16 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Cuckoo Hashing (2), Order Preserving Minimal Perfect Hashing (1)</td>
       <td>Sects 8.5, 8.6</td>
     </tr>
+    <tr>
+      <th scope="row">27/10/25</th>
+      <td>Order Preserving Minimal Perfect Hashing (2), Bloom filters (1).</td>
+      <td>Sects 8.6, 8.7</td>
+    </tr>
+    <tr>
+      <th scope="row">28/10/25</th>
+      <td>Bloom filters: Analysis, lower bound, and variants.</td>
+      <td>Sect 8.7</td>
+    </tr>
 
 
 </table>
