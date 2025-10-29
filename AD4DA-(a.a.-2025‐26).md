@@ -175,6 +175,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Bloom filters: Analysis, lower bound, and variants.</td>
       <td>Sect 8.7</td>
     </tr>
+    <tr>
+      <th scope="row">29/10/25</th>
+      <td>Exercises for the midterm exam</td>
+      <td></td>
+    </tr>
 
 
 </table>
