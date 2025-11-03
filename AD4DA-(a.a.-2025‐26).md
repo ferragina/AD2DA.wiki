@@ -180,6 +180,9 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Exercises for the midterm exam</td>
       <td></td>
     </tr>
-
-
+    <tr>
+      <th scope="row">3/11/25</th>
+      <td>Set intersection using Bloom filters. Exercises on hash tables and Bloom filters.</td>
+      <td>Sect 8.7.2</td>
+    </tr>
 </table>
