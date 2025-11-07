@@ -178,7 +178,7 @@ If students wish to train themselves on the topics of this course, they can sele
     <tr>
       <th scope="row">29/10/25</th>
       <td>Exercises for the midterm exam</td>
-      <td></td>
+      <td><a href="https://www.dropbox.com/scl/fi/2fqi5mo73q9jlgr5nx556/ADDA_251104.pdf?rlkey=bg4fdi3slodpfegzdflterexa&dl=0">Text</a> and <a href="https://www.dropbox.com/scl/fi/13ub5vz642lmqiufnq6u9/ADDA_251104-soluzione.pdf?rlkey=s95fztgbr3jc352hssdlawchd&dl=0">solution</a></td>
     </tr>
     <tr>
       <th scope="row">3/11/25</th>
