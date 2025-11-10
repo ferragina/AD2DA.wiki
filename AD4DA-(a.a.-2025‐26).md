@@ -185,4 +185,19 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Set intersection using Bloom filters. Exercises on hash tables and Bloom filters.</td>
       <td>Sect 8.7.2</td>
     </tr>
+    <tr>
+      <th scope="row">4/11/25</th>
+      <td>Midterm Exam</td>
+      <td></td>
+    </tr>
+    <tr>
+      <th scope="row">5/11/25</th>
+      <td>Integer coding. Prefix free codes: Unary, Elias Gamma and Elias Delta</td>
+      <td>Sects 11, 11.1</td>
+    </tr>
+    <tr>
+      <th scope="row">10/11/25</th>
+      <td>Kraft inequality and the optimal length of an instantaneous code. Variable-byte code.
+      <td>Sect11.4</td>
+    </tr>
 </table>
