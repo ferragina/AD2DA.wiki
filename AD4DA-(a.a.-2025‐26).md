@@ -197,7 +197,12 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">10/11/25</th>
-      <td>Kraft inequality and the optimal length of an instantaneous code. Variable-byte code.
-      <td>Sect11.4</td>
+      <td>Kraft inequality and the optimal length of an instantaneous code. Variable-byte code (1).
+      <td>Sect 11.4.  <a href="slides/kraft.pdf">Slides</a></td>
+    </tr>
+    <tr>
+      <th scope="row">11/11/25</th>
+      <td>Variable-byte code (2). (s,c) dense codes. Elias-Fano code (1)
+      <td>Sects 11.4, 11.6.  <a href="slides/VBcodes.pdf">Slides</a> <a href="code/VBcodes.ipynb">Python notebook</a> </td>
     </tr>
 </table>
