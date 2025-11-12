@@ -202,7 +202,16 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">11/11/25</th>
-      <td>Variable-byte code (2). (s,c) dense codes. Elias-Fano code (1)
+      <td>Variable-byte code (2). (s,c) dense codes. Elias-Fano code: descripton and space bound. 
       <td>Sects 11.4, 11.6.  <a href="slides/VBcodes.pdf">Slides</a> <a href="code/VBcodes.ipynb">Python notebook</a> </td>
     </tr>
+        <tr>
+      <th scope="row">12/11/25</th>
+      <td>Elias-Fano code: Access and NextGEQ operations. Rank/Select operations on binary strings. 
+          Wavelet trees and rank/select operations on arbitrary strings. 
+      <td>Sects 11.6, 15.1  <a href="slides/eliasFano.pdf">Slides Elias Fano</a>, 
+                            <a href="slides/introRankSelect.pdf">Slides rank/select</a>, 
+                            <a href="code/EliasFano.ipynb">Python notebook</a> </td>
+    </tr>
+
 </table>
