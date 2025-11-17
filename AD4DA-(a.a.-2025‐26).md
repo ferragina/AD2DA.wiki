@@ -213,5 +213,12 @@ If students wish to train themselves on the topics of this course, they can sele
                             <a href="slides/introRankSelect.pdf">Slides rank/select</a>, 
                             <a href="code/EliasFano.ipynb">Python notebook</a> </td>
     </tr>
+    <tr> <th scope="row">17/11/25</th>
+      <td>Substring search: suffix tries and suffix trees.</td>
+      <td> Sect. 10.1, 10.2, 10.3. 
+            Slides: <a href="slides/07_tries_and_suffix_tries_v2_edited.pdf">suffix tries</a>,
+      <a href="slides/08_suffix_trees_v2_edited.pdf">suffix trees</a> </td>
+    </tr>
+
 
 </table>
