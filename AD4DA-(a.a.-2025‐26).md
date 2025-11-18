@@ -219,6 +219,11 @@ If students wish to train themselves on the topics of this course, they can sele
             Slides: <a href="slides/07_tries_and_suffix_tries_v2_edited.pdf">suffix tries</a>,
       <a href="slides/08_suffix_trees_v2_edited.pdf">suffix trees</a> </td>
     </tr>
+    <tr> <th scope="row">18/11/25</th>
+      <td>Exercise: finding repetitions on suffix trees. Suffix arrays and LCP arrays.</td>
+      <td> Sect. 10.1, 10.2, 10.3. 
+           Slides: <a href="slides/09_suffix_arrays_v2_edited.pdf">suffix arrays</a> </td>
+    </tr>
 
 
 </table>
