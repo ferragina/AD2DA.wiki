@@ -224,6 +224,13 @@ If students wish to train themselves on the topics of this course, they can sele
       <td> Sect. 10.1, 10.2, 10.3. 
            Slides: <a href="slides/09_suffix_arrays_v2_edited.pdf">suffix arrays</a> </td>
     </tr>
-
-
+    <tr> <th scope="row">24/11/25</th>
+      <td>Suffix Array construction in linear time using the Skew (DC3) algorithm.
+          Building the suffix tree from the suffix/LCP arrays. 
+          Python code for suffix tree construction and search. 
+          Exercise: finding repetitions using suffix arrays and LCP arrays. Suffix arrays and LCP arrays.</td>
+      <td> Sect. 10.2, 10.3. 
+           Slides: <a href="slides/DC3_edited.pdf">suffix array construction</a> 
+           Code:  <a href="code/SuffixTree.ipynb">Suffix Tree class in Python</a></td>
+    </tr>
 </table>
