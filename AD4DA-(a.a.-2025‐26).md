@@ -228,9 +228,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Suffix Array construction in linear time using the Skew (DC3) algorithm.
           Building the suffix tree from the suffix/LCP arrays. 
           Python code for suffix tree construction and search. 
-          Exercise: finding repetitions using suffix arrays and LCP arrays. Suffix arrays and LCP arrays.</td>
+          Exercise: finding repetitions using suffix arrays and LCP arrays.</td>
       <td> Sect. 10.2, 10.3. 
            Slides: <a href="slides/DC3_edited.pdf">suffix array construction</a> 
            Code:  <a href="code/SuffixTree.ipynb">Suffix Tree class in Python</a></td>
     </tr>
+    <tr> <th scope="row">25/11/25</th>
+      <td>The Burrows-Wheeler transform. Computation from the SA and inversion</td>
+      <td>Sect. 14.1. Slides: <a href="slides/BWTcompression.pdf">bwt properties</a>,
+            Code:  <a href="code/bwt.ipynb">bwt computation and inversion</a></td>
+    </tr>
+
 </table>
