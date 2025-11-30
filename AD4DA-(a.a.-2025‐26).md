@@ -238,5 +238,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Sect. 14.1. Slides: <a href="slides/BWTcompression.pdf">bwt properties</a>,
             Code:  <a href="code/bwt.ipynb">bwt computation and inversion</a></td>
     </tr>
+    <tr> <th scope="row">26/11/25</th>
+      <td>Example of BWT inversion.  The BWT as a compressed SA: the FM-index.</td>
+      <td>Sect. 14.5. Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">bwt properties</a></td>
+    </tr>
+    <tr> <th scope="row">1/12/25</th>
+      <td>Comparison of different FM-index implementations (Wavelet Tree vs checkpoints).
+          Exercise on counting the occurrences using a BWT. Exercise on locating the occurrences</td>
+      <td>Sect. 14.5. Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">bwt properties</a></td>
+    </tr>
+
 
 </table>
