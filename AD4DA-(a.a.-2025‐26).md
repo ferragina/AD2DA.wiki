@@ -240,13 +240,16 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr> <th scope="row">26/11/25</th>
       <td>Example of BWT inversion.  The BWT as a compressed SA: the FM-index.</td>
-      <td>Sect. 14.5. Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">bwt properties</a></td>
+      <td>Sect. 14.5. Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">/FM-indices</a></td>
     </tr>
     <tr> <th scope="row">1/12/25</th>
       <td>Comparison of different FM-index implementations (Wavelet Tree vs checkpoints).
-          Exercise on counting the occurrences using a BWT. Exercise on locating the occurrences</td>
-      <td>Sect. 14.5. Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">bwt properties</a></td>
+          Exercise on counting the occurrences using a BWT. Compression of integer arrays</td>
+      <td>Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">FM-index</a> Sect. 15.1</td>
     </tr>
-
+    <tr> <th scope="row">2/12/25</th>
+      <td>Succinct representations of trees</td>
+      <td>Sect. 15.2</td>
+    </tr>
 
 </table>
