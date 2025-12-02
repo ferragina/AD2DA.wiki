@@ -249,7 +249,12 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr> <th scope="row">2/12/25</th>
       <td>Succinct representations of trees</td>
-      <td>Sect. 15.2</td>
+      <td>Sect. 15.2. Slides: <a href="slides/succinctTrees.pdf">succinct trees</a> </td>
     </tr>
+    <tr> <th scope="row">2/12/25</th>
+      <td>Succinct representations of graphs</td>
+      <td>Sect. 15.3</td>
+    </tr>
+
 
 </table>
