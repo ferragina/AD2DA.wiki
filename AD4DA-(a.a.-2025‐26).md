@@ -202,7 +202,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">11/11/25</th>
-      <td>Variable-byte code (2). (s,c) dense codes. Elias-Fano code: descripton and space bound. 
+      <td>Variable-byte code (2). (s,c) dense codes. Elias-Fano code: description and space bound. 
       <td>Sects 11.4, 11.6.  <a href="slides/VBcodes.pdf">Slides</a> <a href="code/VBcodes.ipynb">Python notebook</a> </td>
     </tr>
         <tr>
@@ -251,10 +251,16 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Succinct representations of trees</td>
       <td>Sect. 15.2. Slides: <a href="slides/succinctTrees.pdf">succinct trees</a> </td>
     </tr>
-    <tr> <th scope="row">2/12/25</th>
+    <tr> <th scope="row">3/12/25</th>
       <td>Succinct representations of graphs</td>
       <td>Sect. 15.3</td>
     </tr>
-
-
+    <tr> <th scope="row">10/12/25</th>
+      <td>Exercises for the final exam</td>
+      <td></td>
+    </tr>
+    <tr> <th scope="row">17/12/25</th>
+      <td>Final exam, room M1, 11:00 AM</td>
+      <td></td>
+    </tr>
 </table>
