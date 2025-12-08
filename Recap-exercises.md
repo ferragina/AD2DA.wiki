@@ -103,7 +103,8 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 
 Consider the following binary tree (some nodes have been labelled for convenience)
 
-![a binary tree](images/binaryTree.png)
+
+[[images/binaryTree.png|width=100px|frame|alt=image]]
 
 Describe 1) the binary tree representation
 
