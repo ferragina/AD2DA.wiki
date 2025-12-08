@@ -118,6 +118,9 @@ a bc  de    f
 1 11 1111 00101101 01000000 00
 ```
 
+</details>
+<details>
+
 
 <summary>Solution 2</summary>
 
@@ -127,6 +130,9 @@ a bc  de    f
 1 110 110 110 010 110 10 10 0000
 ```
 
+
+</details>
+<details>
 
 <summary>Solution 3</summary>
 
@@ -144,8 +150,31 @@ ab  df    Bce    E    CA
 Consider the following tree (some nodes have been labelled for convenience)
 
 
-[[images/tree.png|width=350px|alt=A tree with 11 nodes|align=center]]
+[[images/tree.png|width=300px|alt=A tree with 11 nodes|align=center]]
 
 
 
 Describe: 1) the LOUDS representation, 2) the balanced parenthesis representation
+
+<details> 
+
+<summary>Solution 1</summary>
+
+
+```
+      a        b      c    d
+1 11110 000 1110 00 110 0 10 0
+
+```
+
+</details>
+
+<details> 
+
+<summary>Solution 2</summary>
+
+```
+a      b    c  d  DCBA
+(()()()(()()(()(()))))
+```
+</details>
