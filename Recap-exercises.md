@@ -96,6 +96,23 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 
  
 
+## Succinct representation of trees
+
+
+### Binary tree representation
+
+Consider the following binary tree (some nodes have been labelled for convenience)
+
+![a binary tree](images/binaryTree.png)
+
+Describe 1) the binary tree representation
+
+<details> 
+  <summary>Solution</summary>
+
+   `1110001111` 
+
+</details>
 
 
 
