@@ -104,7 +104,8 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 Consider the following binary tree (some nodes have been labelled for convenience)
 
 
-[[images/binaryTree.png|width=100px|frame|alt=image]]
+[[images/binaryTree.png|width=500px|alt=image|align=cente]]
+
 
 Describe 1) the binary tree representation
 
