@@ -96,12 +96,16 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 
  
 
-## Succinct representation of trees
+## Succinct representation of trees and graphs
+
+
+Note: in the LOUDS representation in the slides the role of 0s and 1s is reversed with respect to Sect. 15.2.2 of the textbook. Use the one you prefer. 
+
 
 
 ### Binary tree representation
 
-Consider the following binary tree (some nodes have been labelled for convenience)
+Consider the following binary tree (some nodes have been labeled for convenience)
 
 
 [[images/binaryTree.png|width=350px|alt=A binary tree with 12 nodes|align=cente]]
@@ -144,7 +148,8 @@ ab  df    Bce    E    CA
 </details>
 
 
-In the binary tree representation describe the sequence of rank/select operations require top move from node `a` to node `f`.
+In the binary tree representation describe the sequence of rank/select operations required to move from node `a` to node `f`.
+Recall that each node is identified by its rank in the level order traversal, so a=1, b=2, c=3, d=5, e=6, f=8.
 
 
 <details>
@@ -152,7 +157,7 @@ In the binary tree representation describe the sequence of rank/select operation
 <summary>Solution</summary>
 
 
-Starting with position pa=1 (position of `a`) we have:
+Starting with position pa=1 (id of `a`) we have:
 
 * pb = leftChild(pa) = rank1(2*1) = 2
 * pd = rightChild(pb) = rank1(2*2+1) = 5
@@ -163,9 +168,27 @@ Starting with position pa=1 (position of `a`) we have:
 </details>
 
 
+In the LOUDS representation describe the sequence of rank/select operations require to move from node `e` to the root of teh tree. Recall that each node is identified by its rank in the level order traversal, so a=1, b=2, c=3, d=5, e=6, f=8
+
+
+<details>
+
+<summary>Solution</summary>
+
+Starting with position pe=6 (id of `e`) we have:
+
+* pc = parent(pe) = 1 + rank0(select1(6))  = 1 + 2 = 3
+* pa = parent(pc) = 1 + rank0(select1(3)) = 1  
+
+Since pa=1 we know we have reached the root which is the first node in the level order. 
+
+
+</details>
+
+
 ### Generic tree representation
 
-Consider the following tree (some nodes have been labelled for convenience)
+Consider the following tree (some nodes have been labeled for convenience)
 
 
 [[images/tree.png|width=300px|alt=A tree with 11 nodes|align=center]]
@@ -182,7 +205,6 @@ Describe: 1) the LOUDS representation, 2) the balanced parenthesis representatio
 ```
       a        b      c    d
 1 11110 000 1110 00 110 0 10 0
-
 ```
 
 </details>
@@ -196,3 +218,27 @@ a      b    c  d  DCBA
 (()()()(()()(()(()))))
 ```
 </details>
+
+
+
+## Succinct graph representation
+
+Consider the following adjacency lists, and show ho to compress them using reference compression.
+Each list must be compressed referring to the previous list which has the largest intersection with it. 
+
+
+```
+Id    OutDeg    Successors
+1     8         10 20 30 40 50 60 70 80
+2     4          9 10 40 45
+3     4          8  9 10 40
+4     2         40 60
+5     3         40 70 81
+6     5         10 40 60
+```
+
+For each node, except the first, specify Reference, Copy Lists and Extra nodes. 
+
+
+```
+
