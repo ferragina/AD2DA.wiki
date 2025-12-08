@@ -104,17 +104,48 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 Consider the following binary tree (some nodes have been labelled for convenience)
 
 
-[[images/binaryTree.png|width=500px|alt=image|align=cente]]
+[[images/binaryTree.png|width=350px|alt=A binary tree with 12 nodes|align=cente]]
 
 
-Describe 1) the binary tree representation
+Describe: 1) the binary tree representation, 2) the LOUDS representation, 3) the balanced parenthesis representation
 
 <details> 
-  <summary>Solution</summary>
+<summary>Solution 1</summary>
 
-   `1110001111` 
+
+```
+a bc  de    f
+1 11 1111 00101101 01000000 00
+```
+
+
+<summary>Solution 2</summary>
+
+
+```
+    a   b   c   d   e     f 
+1 110 110 110 010 110 10 10 0000
+```
+
+
+<summary>Solution 3</summary>
+
+```
+ab  df    Bce    E    CA
+((()((())))((()())(())))
+```
 
 </details>
 
 
 
+### Generic tree representation
+
+Consider the following tree (some nodes have been labelled for convenience)
+
+
+[[images/tree.png|width=350px|alt=A tree with 11 nodes|align=center]]
+
+
+
+Describe: 1) the LOUDS representation, 2) the balanced parenthesis representation
