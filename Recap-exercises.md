@@ -144,6 +144,24 @@ ab  df    Bce    E    CA
 </details>
 
 
+In the binary tree representation describe the sequence of rank/select operations require top move from node `a` to node `f`.
+
+
+<details>
+
+<summary>Solution</summary>
+
+
+Starting with position pa=1 (position of `a`) we have:
+
+* pb = leftChild(pa) = rank1(2*1) = 2
+* pd = rightChild(pb) = rank1(2*2+1) = 5
+* pf = leftChild(pd) = rank1(2*5) = 8
+
+
+
+</details>
+
 
 ### Generic tree representation
 
