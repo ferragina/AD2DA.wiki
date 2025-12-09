@@ -271,9 +271,9 @@ For each node, except the first, specify Reference, Copy Lists and Extra nodes.
 
 
 
-### K^2^ representation 
+### $K^2$ representation 
 
-Draw the k^2^ tree encoding the following matrix:
+Draw the $k^2$ tree encoding the following matrix:
 
 
 [[images/binaryMatrix.png|width=350px|alt=A 16x16 binary matrix |align=center]]
@@ -286,10 +286,15 @@ and compute the succinct binary representation of the tree.
 
 <details> 
 
-<summary>Solution 2</summary>
+<summary>Solution</summary>
 
 
-[[images/k2tree.png|width=350px|alt=A k^2^ tree |align=center]]
+Tree representation:
+
+[[images/k2tree.png|width=400px|alt=A k^2^ tree |align=center]]
+
+
+The binary representation is obtained scanning the bits in level order, ie `101111010100...`
 
 </details>
 
