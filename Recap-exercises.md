@@ -30,9 +30,9 @@ The codeword starts with $0^{8}1$
 
 ### Delta encoding
 
-* Decode the sequence $(10)^{15}$ (30 bits in total)
+* Decode the sequence $(10)^{16}1$ (33 bits in total)
 
-* Which is the first value obtained by delta-decoding the sequence $1^6 0^{66} 1^{6} \cdots$
+* Which is the first value obtained by delta-decoding the sequence $0^5 1 0^{55} 1 0^{55} \cdots$
 
 ### Elias-Fano encoding 
 
