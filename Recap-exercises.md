@@ -9,7 +9,7 @@ Suppose that an integer sequence contains the values
  *64* (50 times)
  *250* (20 times)
 
-Estimate the cost of computing the variable byte encoding using 8-bit blocks (7 data + 1 continuation) or 4-bit blocks (3 data + 1 continuation).
+Estimate the space usage of variable byte encoding using 8-bit blocks (7 data + 1 continuation) or 4-bit blocks (3 data + 1 continuation).
 
 
 ### Gamma encoding
@@ -80,6 +80,12 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 1. prove that it cannot be L[0] = `$`
 2. prove that L cannot start with `BAA`
 
+
+<details>
+
+The LF-map must be an order-n cycle, so we cannot have LF(i)=i. Observe that F = `$A...`, in 1 we woudl have LF(0)=0, in 2 LF(1)=1 
+
+</details>	
 
 
 ### Wavelet trees
