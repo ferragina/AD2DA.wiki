@@ -17,6 +17,17 @@ Estimate the space usage of variable byte encoding using 8-bit blocks (7 data + 
 Which are the smallest and the largest integer representable with a Gamma code of 17 bits?
 
 
+<details>
+
+<summary>Hint</summary>
+
+The codeword starts with $0^{8}1$
+
+</details>	
+
+
+
+
 ### Delta encoding
 
 * Decode the sequence $(10)^{15}$ (30 bits in total)
@@ -43,7 +54,7 @@ Which is the LCP array of the string  aaa...aa$ ($n$ a's in total)?
 
 ### Longest common substring 
 
-Show how to compute in linear time the lexicographically smaller longest common substring between S and T, using the suffix tree for the string S#T$. Next, show how to solve the problem still in linear time using the Suffix Aray and LCP array  of S#T$.
+Show how to compute in linear time the lexicographically smaller longest common substring between S and T, using the suffix tree for the string `S#T$`'. Next, show how to solve the problem still in linear time using the Suffix Aray and LCP array  of S#T$.
 
 
 ## BWT, FM-index and Wavelet trees
@@ -60,7 +71,16 @@ To represent the column $L$ and support rank operations over it, we consider the
 
 Compare the space usage and running time of the two solutions. More in general, for which alphabet sizes the Wavelet tree approach is using less space than the sampling approach?
 
-*Hint:* Strategy 1 takes $2|L|$ bits for $L$, and $|L|/512$ times 4 (the alphabet size), times 32 (bits for each sample) bits for the sampled rank values. 
+
+<details>
+
+<summary>Hint</summary>
+
+Strategy 1 takes $2|L|$ bits for $L$, and $|L|/512$ times 4 (the alphabet size), times 32 (bits for each sample) bits for the sampled rank values. 
+
+</details>	
+
+
 
 ### FM-index locate operation
 
@@ -83,7 +103,9 @@ Let L denote the BWT of a string over the alphabet  `$` < `a` < `b`.
 
 <details>
 
-The LF-map must be an order-n cycle, so we cannot have LF(i)=i. Observe that F = `$A...`, in 1 we woudl have LF(0)=0, in 2 LF(1)=1 
+<summary>Hint</summary>
+
+The LF-map must be an order-n cycle, so we cannot have LF(i)=i.
 
 </details>	
 
@@ -105,7 +127,8 @@ The LF-map must be an order-n cycle, so we cannot have LF(i)=i. Observe that F =
 ## Succinct representation of trees and graphs
 
 
-Note: in the LOUDS representation in the slides the role of 0s and 1s is reversed with respect to Sect. 15.2.2 of the textbook. Use the one you prefer. 
+Note: in the LOUDS representation in the slides the role of 0s and 1s is reversed with respect to Sect. 15.2.2 of the textbook. 
+Use the one you prefer. 
 
 
 
@@ -114,7 +137,7 @@ Note: in the LOUDS representation in the slides the role of 0s and 1s is reverse
 Consider the following binary tree (some nodes have been labeled for convenience)
 
 
-[[images/binaryTree.png|width=350px|alt=A binary tree with 12 nodes|align=cente]]
+[[images/binaryTree.png|width=350px|alt=A binary tree with 12 nodes|align=center]]
 
 
 Describe: 1) the binary tree representation, 2) the LOUDS representation, 3) the balanced parenthesis representation
@@ -154,8 +177,8 @@ ab  df    Bce    E    CA
 </details>
 
 
-In the binary tree representation describe the sequence of rank/select operations required to move from node `a` to node `f`.
-Recall that each node is identified by its rank in the level order traversal, so a=1, b=2, c=3, d=5, e=6, f=8.
+Consider the binary tree representation and describe the sequence of rank/select operations required to move from node `a` to node `f`.
+Recall that each node is identified by its position in the level order traversal, so a=1, b=2, c=3, d=5, e=6, f=8.
 
 
 <details>
@@ -174,7 +197,7 @@ Starting with position pa=1 (id of `a`) we have:
 </details>
 
 
-In the LOUDS representation describe the sequence of rank/select operations require to move from node `e` to the root of teh tree. Recall that each node is identified by its rank in the level order traversal, so a=1, b=2, c=3, d=5, e=6, f=8
+In the LOUDS representation describe the sequence of rank/select operations require to move from node `e` to the root of teh tree. Recall that each node is identified by its position in the level order traversal, so a=1, b=2, c=3, d=5, e=6, f=8
 
 
 <details>
@@ -190,6 +213,7 @@ Since pa=1 we know we have reached the root which is the first node in the level
 
 
 </details>
+
 
 
 ### Generic tree representation
@@ -227,7 +251,7 @@ a      b    c  d  DCBA
 
 
 
-## Succinct graph representation
+### Succinct graph representation
 
 Consider the following adjacency lists, and show ho to compress them using reference compression.
 Each list must be compressed referring to the previous list which has the largest intersection with it. 
@@ -246,5 +270,26 @@ Id    OutDeg    Successors
 For each node, except the first, specify Reference, Copy Lists and Extra nodes. 
 
 
-```
+
+### K^2^ representation 
+
+Draw the k^2^ tree encoding the following matrix:
+
+
+[[images/binaryMatrix.png|width=350px|alt=A 16x16 binary matrix |align=center]]
+
+
+and compute the succinct binary representation of the tree.
+
+
+</details>
+
+<details> 
+
+<summary>Solution 2</summary>
+
+
+[[images/k2tree.png|width=350px|alt=A k^2^ tree |align=center]]
+
+</details>
 
