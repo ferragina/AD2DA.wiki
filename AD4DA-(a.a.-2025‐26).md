@@ -10,7 +10,7 @@ This is the material for the course "_Algorithms and Data structures for Data-in
 
 **Language:** English.    
 
-**Question time:** Paolo Ferragina: by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/team/19%3AW26jMp_zdCaL9PGqP-_bqMXPkzibkK10BofDMaFRMRc1%40thread.tacv2/conversations?groupId=96e635b5-26a7-421f-862f-f1d2f500b85e&tenantId=c7456b31-a220-47f5-be52-473828670aa1">virtual room</a> of the course). Giovanni Manzini: TBA, or by appointment.
+**Question time:** Paolo Ferragina: by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/team/19%3AW26jMp_zdCaL9PGqP-_bqMXPkzibkK10BofDMaFRMRc1%40thread.tacv2/conversations?groupId=96e635b5-26a7-421f-862f-f1d2f500b85e&tenantId=c7456b31-a220-47f5-be52-473828670aa1">virtual room</a> of the course). Giovanni Manzini: Tuesday 10:00 AM room 294, or by appointment.
 
 **News:** about this course will be distributed via a <a href="https://t.me/+s262EhpBGlsyZDM0">Telegram channel</a>.
 
@@ -261,6 +261,6 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr> <th scope="row">17/12/25</th>
       <td>Final exam, room M1, 11:00 AM</td>
-      <td></td>
+      <td><a href="exams/251217.pdf">text</a>, <a href="exams/251217solution.pdf">solution</a>.</td>
     </tr>
 </table>
