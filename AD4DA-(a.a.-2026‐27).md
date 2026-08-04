@@ -76,8 +76,8 @@ If students wish to train themselves on the topics of this course, they can sele
   <tbody>
     <tr>
       <th scope="row">15/09/25</th>
-      <td>Key issues about I/Os, RAM *versus* two-level memory model, (asymptotic) time and I/O-complexity, the role of the hierarchical memory in managing massive datasets, an example of I/O-analysis.</td>
-      <td> Chap. 1 </td>
+      <td>First Lecture</td>
+      <td>  </td>
     </tr>
   </tbody>
 </table>
