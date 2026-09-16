@@ -80,7 +80,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Chap 1</td>
     </tr>
     <tr>
-<th scope="row">16/09/25</th>
+<th scope="row">16/09/26</th>
       <td>Some example of I/O-analysis: binary search versus B-tree search. Sorting versus Permuting, RAM versus two-level memory model. Designing a scan_and_sort-based permuter. I/O-complexity of sorting and permuting. I/O-complexity of the binary mergesort.</td>
       <td> Sect. 5.1, 5.1.1. Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note 1</a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
@@ -90,68 +90,68 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>*******</td>
     </tr>
     <tr>
-      <th scope="row">17/09/25</th>
+      <th scope="row">//26</th>
       <td>Multi-way mergesort: I/O complexity and examples or real cases. The case of D disks, and the disk striping technique. Key-value stores: an introduction. Randomised data structure: skip list, with its time and space complexity. </td>
       <td>Sect. 5.1 (no 5.1.2), 5.1.3 and 5.4 (no GreedSort), and <a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes</a> on skip-list (i.e. Sect 8.5)</td>
     </tr>
     <tr>
-      <th scope="row">22/09/25</th>
+      <th scope="row">//26</th>
       <td>No lecture because rooms were not accessible. </td>
       <td></td>
     </tr>
     <tr>
-      <th scope="row">23/09/25</th>
+      <th scope="row">//26</th>
       <td>The structure of a (Web) search engine: crawler, indexer, retriever, ranker. Inverted list: dictionary + posting lists, with examples. List intersection: merge-based approach, binary-search-based approach, mutual partitioning, and two-level intersection. </td>
       <td>Chap. 6</td>
     </tr>
     <tr>
-      <th scope="row">24/09/25</th>
+      <th scope="row">//26</th>
       <td>Uncompacted trie and compacted trie, implementation with hash tables, and analysis of time and space. How to index a dictionary of variable-length strings: (un)compacted tries, and two-level indexing with Front coding. Exercise on two-level indexing.</td>
       <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
     </tr>
     <tr>
-      <th scope="row">29/09/25</th>
+      <th scope="row">//26</th>
       <td>Patricia Trie and its use in the two-level indexing scheme. Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, cosine similarity and its computation via Inverted Lists.</td>
       <td>Sect. 9.5. <a href="https://www.dropbox.com/scl/fi/hcdmyhgbkl0g4c7kxmgog/TF-IDF.ppt?rlkey=2kpvc7jn3h1nvsguuxcy3gdck&dl=0">Slides</a></td>
     </tr>
     <tr>
-      <th scope="row">30/09/25</th>
+      <th scope="row">//26</th>
       <td>Some approaches to speed up the computation of the "best" documents for a query: using IDF, using the term weights, or via clustering. Auto-completion search in a dictionary of strings. Exercises on two-level indexing (with Patricia Trie and Front coding), and on TF-IDF.</td>
       <td></td>
     </tr>
     <tr>
-      <th scope="row">01/10/25</th>
+      <th scope="row">//26</th>
       <td>The problem of searching strings with e-errors in a dictionary. The case of (weighted) edit distance and the use of Dynamic Programming, with its time and space complexity. On the overlap distance and k-grams, and how to use them to approximate the edit distance. An example of overlap distance calculation on a dictionary of strings. </td>
       <td></td>
     </tr>
     <tr>
-      <th scope="row">06/10/25</th>
+      <th scope="row">//26</th>
       <td>An example of a hybrid search engine and retrieval augmented generation, via Weaviate. On creating a text-based search engine using the well-known vector database Weaviate. Specifically, we focused on indexing and querying a textual collection and performing pure textual queries with bm25, vectorized queries with text-embedding models, and hybrid queries. A sketch of a RAG via Weaviate.</td>
       <td><a href="https://github.com/LorenzoBellomo/InformationRetrieval/blob/main/notebooks/4_SearchEngineWeaviate.ipynb">Notebook</a> and talk by Lorenzo Bellomo</td>
     </tr>
     <tr>
-      <th scope="row">07/10/25</th>
+      <th scope="row">//26</th>
       <td>Sorting atomic items. Lower bound for the comparison model. Quicksort: strategies for pivot selection, binary and ternary partition.</td>
       <td>Sects. 5.2, 5.3</td>
     </tr>
     <tr>
-      <th scope="row">08/10/25</th>
+      <th scope="row">//26</th>
       <td>Analysis of Quicksort with random pivot selection. Bounding the stack space usage. 
           Sorting strings: definition of the problem and lower bounds. </td>
       <td>Sect. 5.3, Chap. 7</td>
     </tr>
     <tr>
-      <th scope="row">13/10/25</th>
+      <th scope="row">//26</th>
       <td>Sorting strings: LSD and MSD radix sort. Multi-key Quicksort and ternary search trees. Proof of correctness. Analysis and comparison of their time complexities.</td>
       <td>Chap. 7</td>
     </tr>
     <tr>
-      <th scope="row">14/10/25</th>
+      <th scope="row">//26</th>
       <td>Locality sensitive hashing, off-line and on-line over hamming distance, the case of Cosine-based similarity, with their probabilistic analysis. An exercise.</td>
       <td><a href="https://www.dropbox.com/scl/fi/ebhfx4wnzo0drhd9fk4qw/Lect-04-LSH-technique-and-dedup.pptx?rlkey=jjzi6r5dgfq3012jg3dtxn4q1&e=1&dl=0">Slides</a></td>
     </tr>
     <tr>
-      <th scope="row">15/10/25</th>
+      <th scope="row">//26</th>
       <td>Exact and near duplicate matches in documents. Locality sensitive hashing: the case of documents; shingling, Jaccard similarity and its sketches, with their probabilistic analysis. </td>
       <td></td>
     </tr>
