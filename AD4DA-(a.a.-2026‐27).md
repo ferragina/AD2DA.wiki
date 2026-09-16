@@ -10,7 +10,7 @@ This is the material for the course "_Algorithms and Data structures for Data-in
 
 **Language:** English.    
 
-**Question time:** by appointment or at the end of the lectures.
+**Question time:** by appointment on <a href="https://teams.microsoft.com/l/team/19%3ABkVmTjmvQEFJzFDmguw9hFuGT2EGTPR9OkDJckdtfYM1%40thread.tacv2/conversations?groupId=33bcc8a5-0dd3-418e-97d0-360a35f533a2&tenantId=c7456b31-a220-47f5-be52-473828670aa1">Teams' channel</a>, or at the end of the lectures.
 
 **News:** about this course will be distributed via a <a href="https://t.me/ad4da2026_27">Telegram channel</a>.
 
