@@ -85,9 +85,9 @@ If students wish to train themselves on the topics of this course, they can sele
       <td> Sect. 5.1, 5.1.1. Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note 1</a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
     <tr>
-      <th scope="row">22/09/25</th>
+      <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
-      <td></td>
+      <td>*******</td>
     </tr>
     <tr>
       <th scope="row">17/09/25</th>
