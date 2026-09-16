@@ -84,6 +84,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Some example of I/O-analysis: binary search versus B-tree search. Sorting versus Permuting, RAM versus two-level memory model. Designing a scan_and_sort-based permuter. I/O-complexity of sorting and permuting. I/O-complexity of the binary mergesort.</td>
       <td> Sect. 5.1, 5.1.1. Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note 1</a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
+<tr>
+      <th scope="row"></th>
+      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design and Master Theorem for solving recurrence relations; and Binary Search Trees.</i> </td>
+      <td>Lectures of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
+</tr>
     <tr>
       <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
