@@ -14,7 +14,7 @@ This is the material for the course "_Algorithms and Data structures for Data-in
 
 **News:** about this course will be distributed via a <a href="https://t.me/ad4da2026_27">Telegram channel</a>.
 
-**Official lecture schedule:** The schedule and lecture content are available below and in the <a href="">official registro</a>.
+**Official lecture schedule:** The schedule and lecture content are available below and in the <a href="https://unimap.unipi.it/registri/dettregistriNEW.php?re=11129909::::&ri=9142">official registro</a>.
 
 
 ## Week Schedule of the Lectures (tentative)
