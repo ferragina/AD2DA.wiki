@@ -90,13 +90,24 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Lectures of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
     <tr>
+      <th scope="row">21/09/26</th>
+      <td>Multi-way mergesort: I/O complexity and examples or real cases. The case of D disks, and the disk striping technique. The Snow Plow technique, with examples. </td>
+      <td>Sect. 5.1, 5.1.2, 5.1.3 and 5.4 (no GreedSort)</td>
+    </tr>
+    <tr>
+    <tr>
+      <th scope="row">22/09/2026</th>
+      <td>NO LECTURE </td>
+      <td></td>
+    </tr>
+    <tr>
       <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
       <td>*******</td>
     </tr>
     <tr>
       <th scope="row">//26</th>
-      <td>Multi-way mergesort: I/O complexity and examples or real cases. The case of D disks, and the disk striping technique. Key-value stores: an introduction. Randomised data structure: skip list, with its time and space complexity. </td>
+      <td>Key-value stores: an introduction. Randomised data structure: skip list, with its time and space complexity. </td>
       <td>Sect. 5.1 (no 5.1.2), 5.1.3 and 5.4 (no GreedSort), and <a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes</a> on skip-list (i.e. Sect 8.5)</td>
     </tr>
     <tr>
