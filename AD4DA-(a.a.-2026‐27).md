@@ -101,19 +101,14 @@ If students wish to train themselves on the topics of this course, they can sele
       <td></td>
     </tr>
     <tr>
+      <th scope="row">//26</th>
+      <td>Random sampling: definition, Reservoir sampling algorithm. Key-value stores: an introduction. Randomised data structure: skip list, with its time and space complexity. </td>
+      <td> sect. 3.3 and<a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes</a> on skip-list (i.e. Sect 8.5)</td>
+    </tr>    
+<tr>
       <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
       <td>*******</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>Key-value stores: an introduction. Randomised data structure: skip list, with its time and space complexity. </td>
-      <td>Sect. 5.1 (no 5.1.2), 5.1.3 and 5.4 (no GreedSort), and <a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes</a> on skip-list (i.e. Sect 8.5)</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>No lecture because rooms were not accessible. </td>
-      <td></td>
     </tr>
     <tr>
       <th scope="row">//26</th>
