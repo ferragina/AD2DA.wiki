@@ -137,19 +137,8 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">//26</th>
-      <td>An example of a hybrid search engine and retrieval augmented generation, via Weaviate. On creating a text-based search engine using the well-known vector database Weaviate. Specifically, we focused on indexing and querying a textual collection and performing pure textual queries with bm25, vectorized queries with text-embedding models, and hybrid queries. A sketch of a RAG via Weaviate.</td>
+      <td>An example of a hybrid search engine and retrieval-augmented generation via Weaviate. On creating a text-based search engine using the well-known vector database Weaviate. Specifically, we focused on indexing and querying a textual collection and performing pure textual queries with bm25, vectorized queries with text-embedding models, and hybrid queries. A sketch of a RAG via Weaviate.</td>
       <td><a href="https://github.com/LorenzoBellomo/InformationRetrieval/blob/main/notebooks/4_SearchEngineWeaviate.ipynb">Notebook</a> and talk by Lorenzo Bellomo</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>Sorting atomic items. Lower bound for the comparison model. Quicksort: strategies for pivot selection, binary and ternary partition.</td>
-      <td>Sects. 5.2, 5.3</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>Analysis of Quicksort with random pivot selection. Bounding the stack space usage. 
-          Sorting strings: definition of the problem and lower bounds. </td>
-      <td>Sect. 5.3, Chap. 7</td>
     </tr>
     <tr>
       <th scope="row">//26</th>
