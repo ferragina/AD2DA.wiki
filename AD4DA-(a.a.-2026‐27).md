@@ -107,7 +107,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">28/09/26</th>
-      <td>Sorting strings: Multi-key Quicksort. Proof of correctness and time complexity. Lower bound on sorting strings. Ternary search trees: definition, construction, search by exact, prefix, lexicographic, and range. Exercises. </td>
+      <td>Sorting strings: Multi-key Quicksort. Proof of correctness and time complexity. Lower bound on sorting strings. Ternary search trees: definition, construction, search by exact match, prefix, lexicographic, and range. Exercises. </td>
       <td>Sect. 7.1 and 7.3.</td>
     </tr>    
 <tr>
