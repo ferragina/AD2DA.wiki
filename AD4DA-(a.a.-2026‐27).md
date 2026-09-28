@@ -104,6 +104,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <th scope="row">23/09/26</th>
       <td>Random sampling: definition, Reservoir sampling algorithm. Key-value stores: an introduction. Randomised data structure: skip list, with its time and space complexity. </td>
       <td> sect. 3.3 and <a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes</a> on skip-list (i.e. Sect 8.5)</td>
+    </tr>
+    <tr>
+      <th scope="row">//26</th>
+      <td>Sorting strings: Multi-key Quicksort and ternary search trees. Proof of correctness. Analysis and comparison of their time complexities. Exercises. </td>
+      <td>Chap. 7</td>
     </tr>    
 <tr>
       <th scope="row">*******</th>
@@ -139,11 +144,6 @@ If students wish to train themselves on the topics of this course, they can sele
       <th scope="row">//26</th>
       <td>An example of a hybrid search engine and retrieval-augmented generation via Weaviate. On creating a text-based search engine using the well-known vector database Weaviate. Specifically, we focused on indexing and querying a textual collection and performing pure textual queries with bm25, vectorized queries with text-embedding models, and hybrid queries. A sketch of a RAG via Weaviate.</td>
       <td><a href="https://github.com/LorenzoBellomo/InformationRetrieval/blob/main/notebooks/4_SearchEngineWeaviate.ipynb">Notebook</a> and talk by Lorenzo Bellomo</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>Sorting strings: LSD and MSD radix sort. Multi-key Quicksort and ternary search trees. Proof of correctness. Analysis and comparison of their time complexities.</td>
-      <td>Chap. 7</td>
     </tr>
     <tr>
       <th scope="row">//26</th>
