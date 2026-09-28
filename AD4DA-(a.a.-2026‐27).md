@@ -106,7 +106,7 @@ If students wish to train themselves on the topics of this course, they can sele
       <td> sect. 3.3 and <a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">notes</a> on skip-list (i.e. Sect 8.5)</td>
     </tr>
     <tr>
-      <th scope="row">//26</th>
+      <th scope="row">28/09/26</th>
       <td>Sorting strings: Multi-key Quicksort and ternary search trees. Proof of correctness. Analysis and comparison of their time complexities. Exercises. </td>
       <td>Chap. 7</td>
     </tr>    
