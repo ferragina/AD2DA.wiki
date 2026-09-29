@@ -110,15 +110,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Sorting strings: Multi-key Quicksort. Proof of correctness and time complexity. Lower bound on sorting strings. Ternary search trees: definition, construction, search by exact match, prefix, lexicographic, and range. Exercises. </td>
       <td>Sect. 7.1 and 7.3.</td>
     </tr>    
+    <tr>
+      <th scope="row">29/09/26</th>
+      <td>Uncompacted trie and compacted trie, implementation with triples for edge labels, and analysis of time and space. How to index a dictionary of variable-length strings: (un)compacted tries, and two-level indexing with Front coding. Auto-completion search: definition and implementation via tries.</td>
+      <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
+    </tr>
 <tr>
       <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
       <td>*******</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>Uncompacted trie and compacted trie, implementation with hash tables, and analysis of time and space. How to index a dictionary of variable-length strings: (un)compacted tries, and two-level indexing with Front coding.</td>
-      <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
     </tr>
     <tr>
       <th scope="row">//26</th>
