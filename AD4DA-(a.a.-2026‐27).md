@@ -115,15 +115,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Uncompacted trie and compacted trie, implementation with triples for edge labels, and analysis of time and space. How to index a dictionary of variable-length strings: (un)compacted tries, and two-level indexing with Front coding. How to implement search by exact match, prefix, lexicographic, and range. Auto-completion search: definition and implementation via tries. Exercises.</td>
       <td>Sect. 9.1, 9.1.1, 9.1.2, 9.4, 9.5.</td>
     </tr>
+    <tr>
+      <th scope="row">30/09/26</th>
+      <td>Patricia Trie and its use in the two-level indexing scheme. Exercise. </td>
+      <td>Sect. 9.5.</td>
+    </tr>
 <tr>
       <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
       <td>*******</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>Patricia Trie and its use in the two-level indexing scheme.</td>
-      <td>Sect. 9.5. <a href="https://www.dropbox.com/scl/fi/hcdmyhgbkl0g4c7kxmgog/TF-IDF.ppt?rlkey=2kpvc7jn3h1nvsguuxcy3gdck&dl=0">Slides</a></td>
     </tr>
     <tr>
       <th scope="row">//26</th>
@@ -133,7 +133,7 @@ If students wish to train themselves on the topics of this course, they can sele
     <tr>
       <th scope="row">//26</th>
       <td>Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, cosine similarity and its computation via Inverted Lists. Some approaches to speed up the computation of the "best" documents for a query: using IDF, using the term weights, or via clustering. Auto-completion search in a dictionary of strings. Exercises on two-level indexing (with Patricia Trie and Front coding), and on TF-IDF.</td>
-      <td></td>
+      <td><a href="https://www.dropbox.com/scl/fi/hcdmyhgbkl0g4c7kxmgog/TF-IDF.ppt?rlkey=2kpvc7jn3h1nvsguuxcy3gdck&dl=0">Slides</a></td>
     </tr>
     <tr>
       <th scope="row">//26</th>
