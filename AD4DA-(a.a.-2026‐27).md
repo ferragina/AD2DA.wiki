@@ -120,7 +120,20 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Patricia Trie and its use in the two-level indexing scheme. Exercise. </td>
       <td>Sect. 9.5.</td>
     </tr>
-<tr>
+    <tr>
+      <th scope="row">5/10/2</th>
+      <td>Codes: nonsingular, uniquely decodable and istantaneous (prefix free). Kraft inequality.
+          Integer coding. Prefix free intger codes: Unary and Elias Gamma.
+          Optimal length of an instantaneous code.</td>
+      <td>Sects 11, 11.1. <a href="slides/kraft.pdf">Slides</a></td>
+    </tr>
+    <tr>
+      <th scope="row">6/10/2</th>
+      <td>Entropy and its relationship with Huffman codes. Elias delta code. Variable-byte codes.
+      <td>Sect 11.4.  </td>
+    </tr>
+
+  <tr>
       <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
       <td>*******</td>
