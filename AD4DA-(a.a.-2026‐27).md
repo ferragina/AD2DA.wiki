@@ -121,16 +121,22 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Sect. 9.5.</td>
     </tr>
     <tr>
-      <th scope="row">5/10/2</th>
-      <td>Codes: nonsingular, uniquely decodable and istantaneous (prefix free). Kraft inequality.
-          Integer coding. Prefix free intger codes: Unary and Elias Gamma.
+      <th scope="row">5/10/26</th>
+      <td>Codes: nonsingular, uniquely decodable and prefix free (istantaneous). Kraft inequality.
+          Integer coding. Prefix free integer codes: Unary and Elias Gamma.
           Optimal length of an instantaneous code.</td>
       <td>Sects 11, 11.1. <a href="slides/kraft.pdf">Slides</a></td>
     </tr>
     <tr>
-      <th scope="row">6/10/2</th>
+      <th scope="row">6/10/26</th>
       <td>Entropy and its relationship with Huffman codes. Elias delta code. Variable-byte codes.
-      <td>Sect 11.4.  </td>
+      <td>Sect 12.1, 11.1, 11.4  
+          <a href="slides/VBcodes.pdf">Slides</a> <a href="code/VBcodes.ipynb">Python notebook</a></td>
+    </tr>
+    <tr>
+      <th scope="row">7/10/26</th>
+      <td>Exercises on integer coding. Elias-Fano code: description, space bound, Access and NextGEQ operations.
+      <td>Sects 11.6, 15.1</td>
     </tr>
 
   <tr>
