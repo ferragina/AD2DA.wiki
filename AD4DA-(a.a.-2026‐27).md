@@ -135,7 +135,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">7/10/26</th>
-      <td>Exercises on integer coding. Elias-Fano code: description, space bound, Access and NextGEQ operations.
+      <td>Elias-Fano code: description, space bound and access operation. Exercises on integer coding. 
       <td>Sects 11.6, 15.1</td>
     </tr>
 
