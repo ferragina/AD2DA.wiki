@@ -135,9 +135,16 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">7/10/26</th>
-      <td>Elias-Fano code: description, space bound and access operation. Exercises on integer coding. 
+      <td>Elias-Fano code: description, space bound and access operation. Exercises on the different integer coding schemes. 
       <td>Sects 11.6, 15.1. <a href="slides/eliasFano.pdf">Slides Elias Fano</a> </td>
     </tr>
+    <tr>
+      <th scope="row">12/10/26</th>
+      <td>Elias-Fano code: nextGEQ operation. Rank/Select operations on binary strings. Exercises on the different integer coding schemes. 
+      <td> </td>
+    </tr>
+
+
 
   <tr>
       <th scope="row">*******</th>
