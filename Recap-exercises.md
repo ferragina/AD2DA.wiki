@@ -26,17 +26,45 @@ The codeword starts with $0^{8}1$
 </details>	
 
 
+* Decode the sequence $0110011000110000110000011000$
 
 
 ### Delta encoding
 
 * Decode the sequence $(10)^{16}1$ (33 bits in total)
 
+* Decode the sequence $01100110001100001100000110$
+
 * Which is the first value obtained by delta-decoding the sequence $0^5 1 0^{55} 1 0^{55} \cdots$
+
+
+### Comparison of encoding lengths
+
+* Encode the integers 10, 20, 30, 40 with Gamma, Delta and plain Variable-byte encoding (7+1). Which is the one producing the smallest total length?
+
+<details>
+
+<summary>Hint</summary>
+
+Total lengths: 36 bits (Gamma and Delta), 32 bits (VB). 
+
+</details>  
+
+
+
 
 ### Elias-Fano encoding 
 
-* The Elias-Fano coding of a sequence of integers in [0,100] is 
+
+* Encode the sequence of integers: $2, 3, 5, 8, 13, 21, 34$ belonging to the universe $[0,40)$
+
+<summary>Hint</summary>
+
+$\ell=3,\; |L| = 21,\; |H|=12.$
+</details>  
+
+
+* The Elias-Fano coding of a sequence of integers in $[0,101)$ is 
 L = `00000000100001100011`, H= `11100010`. Which is the largest integer in the sequence? 
 
 * Find a sequence of 4 increasing integers, whose Elias-Fano encoding returns an array $L$ of all 0's
