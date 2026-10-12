@@ -96,7 +96,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
     <tr>
-      <th scope="row">22/09/2026</th>
+      <th scope="row">22/09/26</th>
       <td>NO LECTURE </td>
       <td></td>
     </tr>
@@ -136,15 +136,13 @@ If students wish to train themselves on the topics of this course, they can sele
     <tr>
       <th scope="row">7/10/26</th>
       <td>Elias-Fano code: description, space bound and access operation. Exercises on the different integer coding schemes. 
-      <td>Sects 11.6, 15.1. <a href="slides/eliasFano.pdf">Slides Elias Fano</a> </td>
+      <td>Sects 11.6<a href="slides/eliasFano.pdf">Slides Elias Fano</a> </td>
     </tr>
     <tr>
       <th scope="row">12/10/26</th>
-      <td>Elias-Fano code: nextGEQ operation. Rank/Select operations on binary strings. Exercises on the different integer coding schemes. 
-      <td> </td>
+      <td>Rank/Select operations on binary strings. Elias-Fano code: nextGEQ operation. Exercises on Elias-Fano coding. 
+      <td>Sects 11.6, 15.1.1   <a href="slides/introRankSelect.pdf">Slides rank/select</a> (up to page 6).</td>
     </tr>
-
-
 
   <tr>
       <th scope="row">*******</th>
