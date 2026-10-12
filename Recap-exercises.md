@@ -58,10 +58,12 @@ Total lengths: 36 bits (Gamma and Delta), 32 bits (VB).
 
 Encode the sequence of integers: $2, 3, 5, 8, 13, 21, 34$ belonging to the universe $[0,40)$
 
+<details>
 <summary>Hint</summary>
 
 $\ell=3,\; |L| = 21,\; |H|=12.$
 </details>  
+
 
 
 The Elias-Fano coding of a sequence of integers in $[0,101)$ is 
