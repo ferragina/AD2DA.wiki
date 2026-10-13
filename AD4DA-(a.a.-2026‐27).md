@@ -150,7 +150,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">13/10/26 (afternoon)</th>
-      <td>Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, document similarity based on cosine or Euclidean distance or scalar product. Some approaches to speed up the computation of the "best" documents for a query: using the top-k best TF-IDF of a term, or via clustering.</td>
+      <td>Intersection by multiple terms. Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, document similarity based on cosine or Euclidean distance or scalar product. Some approaches to speed up the computation of the "best" documents for a query: using the top-k best TF-IDF of a term, or via clustering.</td>
       <td><a href="https://www.dropbox.com/scl/fi/hcdmyhgbkl0g4c7kxmgog/TF-IDF.ppt?rlkey=2kpvc7jn3h1nvsguuxcy3gdck&dl=0">Slides</a></td>
     </tr>
   <tr>
