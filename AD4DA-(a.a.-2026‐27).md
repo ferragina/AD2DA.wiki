@@ -143,16 +143,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Rank/Select operations on binary strings. Elias-Fano code: nextGEQ operation. Exercises on Elias-Fano coding. 
       <td>Sects 11.6, 15.1.1   <a href="slides/introRankSelect.pdf">Slides rank/select</a> (up to page 6).</td>
     </tr>
-
+    <tr>
+      <th scope="row">13/10/26</th>
+      <td>The structure of a (Web) search engine: crawler, indexer, retriever, ranker. Inverted list: dictionary + posting lists, with examples. List intersection: merge-based approach, binary-search-based approach, mutual partitioning, and two-level intersection. </td>
+      <td>Chap. 6</td>
+    </tr>
   <tr>
       <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
       <td>*******</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>The structure of a (Web) search engine: crawler, indexer, retriever, ranker. Inverted list: dictionary + posting lists, with examples. List intersection: merge-based approach, binary-search-based approach, mutual partitioning, and two-level intersection. </td>
-      <td>Chap. 6</td>
     </tr>
     <tr>
       <th scope="row">//26</th>
