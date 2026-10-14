@@ -153,15 +153,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Intersection by multiple terms. Textual ranking: TF-IDF, the vector space model, the case of sparse vectors, document similarity based on cosine or Euclidean distance or scalar product. Some approaches to speed up the computation of the "best" documents for a query: using the top-k best TF-IDF of a term, or via clustering.</td>
       <td></td>
     </tr>
+    <tr>
+      <th scope="row">14/10/26</th>
+      <td>The problem of searching strings with e-errors in a dictionary. The case of (weighted) edit distance and the use of Dynamic Programming, with its time and space complexity. On the overlap distance and k-grams, and how to use them to approximate the edit distance. An example of overlap distance calculation on a dictionary of strings. </td>
+      <td><a href="https://www.dropbox.com/scl/fi/i30k41dtjqv6t6amgjr07/Edit-distance.pptx?rlkey=y0ob6l4x54wgwtks112rfuaek&dl=0">Slides</a></td>
+    </tr>
   <tr>
       <th scope="row">*******</th>
       <td>OLD TOPICS TO BE UPDATED </td>
       <td>*******</td>
-    </tr>
-    <tr>
-      <th scope="row">//26</th>
-      <td>The problem of searching strings with e-errors in a dictionary. The case of (weighted) edit distance and the use of Dynamic Programming, with its time and space complexity. On the overlap distance and k-grams, and how to use them to approximate the edit distance. An example of overlap distance calculation on a dictionary of strings. </td>
-      <td></td>
     </tr>
     <tr>
       <th scope="row">//26</th>
