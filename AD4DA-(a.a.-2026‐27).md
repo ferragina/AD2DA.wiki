@@ -160,7 +160,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">19/10/26</th>
-      < td> Locality-sensitive hashing, off-line and on-line over Hamming distance, and probabilistic analysis.</td>
+      <td> Locality-sensitive hashing, off-line and on-line over Hamming distance, and probabilistic analysis.</td>
       <td><a href="https://www.dropbox.com/scl/fi/ebhfx4wnzo0drhd9fk4qw/Lect-04-LSH-technique-and-dedup.pptx?rlkey=jjzi6r5dgfq3012jg3dtxn4q1&e=1&dl=0">Slides</a></td>
     </tr>
     <tr>
