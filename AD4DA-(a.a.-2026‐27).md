@@ -159,13 +159,22 @@ If students wish to train themselves on the topics of this course, they can sele
       <td><a href="https://www.dropbox.com/scl/fi/i30k41dtjqv6t6amgjr07/Edit-distance.pptx?rlkey=y0ob6l4x54wgwtks112rfuaek&dl=0">Slides</a></td>
     </tr>
     <tr>
-      <th scope="row">//26</th>
+      <th scope="row">19/10/26</th>
       < td> Locality-sensitive hashing, off-line and on-line over Hamming distance, and probabilistic analysis.</td>
       <td><a href="https://www.dropbox.com/scl/fi/ebhfx4wnzo0drhd9fk4qw/Lect-04-LSH-technique-and-dedup.pptx?rlkey=jjzi6r5dgfq3012jg3dtxn4q1&e=1&dl=0">Slides</a></td>
     </tr>
     <tr>
-      <th scope="row">//26</th>
+      <th scope="row">20/10/26</th>
       <td>Exact and near-duplicate matches in documents. Locality-sensitive hashing for documents: shingling, Jaccard similarity and its sketches, with their probabilistic analysis. </td>
+      <td></td>
+    <tr>
+      <th scope="row">21/10/26</th>
+      <td>Exercises for the Midterm exam. </td>
+      <td></td>
+    </tr>
+    <tr>
+      <th scope="row">30/10/26 (9:00 - Room D3)</th>
+      <td>Midterm exam. </td>
       <td></td>
     </tr>
 
