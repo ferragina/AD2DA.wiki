@@ -185,17 +185,16 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr> <th scope="row">28/10/26</th>
       <td>Skew algorithm for suffix array construction. 
-          From the suffix tree to SA/LCP array and viceversa.
-          Exercise: finding repetitions using suffix arrays and LCP arrays.</td>
+          From the suffix tree to SA/LCP array and viceversa.</td>
       <td> Sect. 10.2, 10.3. 
-           Slides: <a href="skew.pdf">suffix arrays</a> </td>
+           Slides: <a href="slides/skew.pdf">suffix arrays</a> </td>
     </tr>
     <tr> <th scope="row">2/11/26</th>
-      <td>Computation of the LCP array.</td>
-      <td></td>
+      <td>Linear time computation of the LCP array. 
+          Exercise: finding repetitions using suffix arrays and LCP arrays.
+          Introduction to the Burrows-Wheeler Transform</td>
+      <td>Sect. 10.2.2. Slides: <a href="slides/kasai_lcp.pdf">suffix arrays</a></td>
     </tr>
-
-
 
     <tr>
       <th scope="row">17/10/26</th>
