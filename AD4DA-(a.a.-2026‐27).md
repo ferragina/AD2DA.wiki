@@ -195,6 +195,12 @@ If students wish to train themselves on the topics of this course, they can sele
           Introduction to the Burrows-Wheeler Transform</td>
       <td>Sect. 10.2.2. Slides: <a href="slides/kasai_lcp.pdf">suffix arrays</a></td>
     </tr>
+    <tr> <th scope="row">3/11/26</th>
+      <td>The Burrows-Wheeler transform. Computation from the SA and inversion</td>
+      <td>Sect. 14.1. Slides: <a href="slides/BWTcompression.pdf">BWT properties</a>,
+            Code:  <a href="code/bwt.ipynb">BWT computation and inversion</a></td>
+    </tr>
+
 
     <tr>
       <th scope="row">17/10/26</th>
