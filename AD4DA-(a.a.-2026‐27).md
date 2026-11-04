@@ -200,7 +200,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Sect. 14.1. Slides: <a href="slides/BWTcompression.pdf">BWT properties</a>,
             Code:  <a href="code/bwt.ipynb">BWT computation and inversion</a></td>
     </tr>
-
+    <tr> <th scope="row">26/11/25</th>
+      <td>The BWT as a compressed Suffix Array. The Wavelet tree data structure.</td>
+      <td>Sect. 14.5. Slides: <a href="slides/BWTindexing.pdf">BWT index</a>, 
+          <a href="slides/introRankSelect.pdf">Wavelet trees</a>.</td>
+    </tr>
 
     <tr>
       <th scope="row">17/10/26</th>
