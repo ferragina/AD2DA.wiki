@@ -210,15 +210,15 @@ If students wish to train themselves on the topics of this course, they can sele
       <td></td>
     </tr>
     <tr> <th scope="row">10/11/26</th>
-      <td>Wavelet trees for range quantile queries. BWT+WT = compressed Suffix Array. 
-          Finding the positions of the occurrences. Exercises on BWT-indexing</td>
-      <td>Sect. 14.5. Slides: <a href="slides/BWTcompression.pdf">BWT as a compressed index</a></td>
+      <td>Wavelet trees for range quantile queries. Exercises on WT. BWT+WT = compressed Suffix Array. 
+          Finding the positions of the occurrences.</td>
+      <td>Sect. 14.5. Slides: <a href="slides/introRankSelect.pdf">Wavelet trees</a> and <a href="slides/BWTindexing.pdf">BWT as a compressed index</a></td>
     </tr>
     <tr> <th scope="row">11/11/26</th>
-      <td>The BWT as a compressed SA: the FM-index and Bowtie. 
+      <td>Again on the BWT as a compressed SA: the FM-index and Bowtie. 
           Comparison of different FM-index implementations (Wavelet Tree vs checkpoints).
           Exercise on counting the occurrences using a BWT.</td>
-      <td>Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">FM-index</a> Sect. 15.1</td>
+      <td>Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">FM-index and Bowtie</a></td>
     </tr>
 
 
