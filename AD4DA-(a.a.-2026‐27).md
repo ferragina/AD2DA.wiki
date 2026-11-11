@@ -212,19 +212,15 @@ If students wish to train themselves on the topics of this course, they can sele
     <tr> <th scope="row">10/11/26</th>
       <td>Wavelet trees for range quantile queries. Exercises on WT. BWT+WT = compressed Suffix Array. 
           Finding the positions of the occurrences.</td>
-      <td>Sect. 14.5. Slides: <a href="slides/introRankSelect.pdf">Wavelet trees</a> and <a href="slides/BWTindexing.pdf">BWT as a compressed index</a></td>
+      <td>Sect. 14.5. Slides: <a href="slides/introRankSelect.pdf">Wavelet trees</a> and <a href="slides/BWTindexing.pdf">BWT as a compressed index</a>.  <a href=https://www.sciencedirect.com/science/article/pii/S1570866713000610>Review paper on Wavelet trees</a> </td>
     </tr>
-    <tr> <th scope="row">11/11/26</th>
-      <td>Again on the BWT as a compressed SA: the FM-index and Bowtie. 
-          Comparison of different FM-index implementations (Wavelet Tree vs checkpoints).
-          Exercise on counting the occurrences using a BWT.</td>
-      <td>Slides: <a href="slides/10_bwt_and_fm_index_v2_edited.pdf">FM-index and Bowtie</a></td>
+    <tr> <th scope="row">16/11/26</th>
+      <td>The Dictionary problem: Direct-Address Tables, Hash tables with chaining, results for simple uniform hashing. 
+          Results for universal hashing.</td>
+      <td>Sects 8.1, 8.2, 8.3</td>
     </tr>
-
-
-
     <tr>
-      <th scope="row">17/10/26</th>
+      <th scope="row">17/11/26</th>
       <td>Midterm exam. Room L1</td>
       <td></td>
     </tr>
