@@ -214,19 +214,24 @@ If students wish to train themselves on the topics of this course, they can sele
           Finding the positions of the occurrences.</td>
       <td>Sect. 14.5. Slides: <a href="slides/introRankSelect.pdf">Wavelet trees</a> and <a href="slides/BWTindexing.pdf">BWT as a compressed index</a>.  <a href=https://www.sciencedirect.com/science/article/pii/S1570866713000610>Review paper on Wavelet trees</a> </td>
     </tr>
-   <tr> <th scope="row">10/11/26</th>
+   <tr> <th scope="row">11/11/26</th>
       <td>Compressed indices: final remarks and exercises.</td>
       <td>See final slides of BWTindexing.pdf</td>
     </tr>
     <tr> <th scope="row">16/11/26</th>
       <td>The Dictionary problem: Direct-Address Tables, Hash tables with chaining, results for simple uniform hashing. 
-          Results for universal hashing.</td>
-      <td>Sects 8.1, 8.2, 8.3</td>
+          Results for universal hashing: average length of the longest lists using 1 or 2 hash functions. </td>
+      <td>Sects 8.1, 8.2, 8.3 (no proof of Theorem 8.3)</td>
     </tr>
     <tr>
       <th scope="row">17/11/26</th>
       <td>Midterm exam. Room L1</td>
       <td></td>
+    </tr>
+    <tr>
+      <th scope="row">18/11/26</th>
+      <td>Universal hash functions. Cuckoo Hashing.</td>
+      <td>Sects 8.3, 8.5</td>
     </tr>
 
   </tbody>
