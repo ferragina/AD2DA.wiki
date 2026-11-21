@@ -230,9 +230,18 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">18/11/26</th>
-      <td>Universal hash functions. Cuckoo Hashing.</td>
-      <td>Sects 8.3, 8.5</td>
+      <td>Construction and properties of universal hash functions</td>
+      <td>Sects 8.3</td>
     </tr>
-
+    <tr>
+      <th scope="row">23/11/26</th>
+      <td>Power of two choices. Cuckoo Hashing. Order Preserving Minimal Perfect Hashing</td>
+      <td>Sects 8.3, 8.4, 8.6</td>
+    </tr>
+    <tr>
+      <th scope="row">24/11/26</th>
+      <td>Bloom filters. Exercises on hash tables, power of two choices and Bloom filters.</td>
+      <td>Sect 8.7.2</td>
+    </tr>
   </tbody>
 </table>
