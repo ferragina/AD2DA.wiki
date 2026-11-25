@@ -239,14 +239,19 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Sects 8.3, 88.6</td>
     </tr>
     <tr>
-      <th scope="row">23/11/26</th>
+      <th scope="row">24/11/26</th>
       <td>Cuckoo Hashing (2)</td>
       <td>Sect. 8.6</td>
     </tr>
     <tr>
       <th scope="row">25/11/26</th>
-      <td> Order Preserving Minimal Perfect Hashing. Bloom filters. Exercises on hash tables, power of two choices and Bloom filters.</td>
+      <td>Order Preserving Minimal Perfect Hashing. Bloom filters (1)</td>
       <td>Sects 8.4 8.7</td>
     </tr>
+    <tr>
+      <th scope="row">30/11/26</th>
+      <td>Bloom filters (2)</td>
+      <td>Sect. 8.7</td>
+    </tr>    
   </tbody>
 </table>
