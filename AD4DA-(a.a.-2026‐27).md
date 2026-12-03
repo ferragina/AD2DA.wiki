@@ -257,11 +257,11 @@ If students wish to train themselves on the topics of this course, they can sele
       <th scope="row">1/12/26</th>
       <td>Succinct representation of trees: Balanced Parantheses</td>
       <td>Slides: <a href="slides/suc_trees.pdf">Succinct trees</a> and 
-                 <a href="slides/rangemM_trees.pdf">Range min-max trees</a> 
+                 <a href="slides/rangemM_trees.pdf">Range min-max trees</a>. 
                  Chapter 7 of <a href="https://users.dcc.uchile.cl/~gnavarro/CDSbook/">Compact Data Structures</a></td>
     </tr>
     <tr>
-      <th scope="row">1/12/26</th>
+      <th scope="row">2/12/26</th>
       <td>Succinct representation of trees: DFUDS. XBWT for labeled trees</td>
       <td>Slides: <a href="slides/suc_trees.pdf">Succinct trees</a> and 
                  <a href="slides/xbwt3.pdf">XBWT</a>. 
