@@ -250,8 +250,32 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr>
       <th scope="row">30/11/26</th>
-      <td>Bloom filters (2)</td>
-      <td>Sect. 8.7</td>
+      <td>Bloom filters (2). Succinct representation of trees: LOUDS</td>
+      <td>Sect. 8.7 (8.7.2 excluded). Slides: <a href="slides/suc_trees.pdf">Succinct trees</a></td>
+    </tr>    
+    <tr>
+      <th scope="row">1/12/26</th>
+      <td>Succinct representation of trees: Balanced Parantheses</td>
+      <td>Slides: <a href="slides/suc_trees.pdf">Succinct trees</a> and 
+                 <a href="slides/rangemM_trees.pdf">Range min-max trees</a> 
+                 Chapter 7 of <a href="https://users.dcc.uchile.cl/~gnavarro/CDSbook/">Compact Data Structures</a></td>
+    </tr>
+    <tr>
+      <th scope="row">1/12/26</th>
+      <td>Succinct representation of trees: DFUDS. XBWT for labeled trees</td>
+      <td>Slides: <a href="slides/suc_trees.pdf">Succinct trees</a> and 
+                 <a href="slides/xbwt3.pdf">XBWT</a>. 
+                 Original <a href="https://dl.acm.org/doi/abs/10.1145/1613676.1613680">paper on the XBWT</a></td>
+    </tr>    
+    <tr>
+      <th scope="row">9/12/26</th>
+      <td>Exercises for the Final exam</td>
+      <td> </td>
+    </tr>    
+    <tr>
+      <th scope="row">15/12/26</th>
+      <td>Final exam: room C1 (only for students who passed the midterm)</td>
+      <td> </td>
     </tr>    
   </tbody>
 </table>
