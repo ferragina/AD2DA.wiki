@@ -255,7 +255,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>    
     <tr>
       <th scope="row">1/12/26</th>
-      <td>Succinct representation of trees: Balanced Parantheses</td>
+      <td>Succinct representation of trees: Balanced Parentheses</td>
       <td>Slides: <a href="slides/suc_trees.pdf">Succinct trees</a> and 
                  <a href="slides/rangemM_trees.pdf">Range min-max trees</a>. 
                  Chapter 7 of <a href="https://users.dcc.uchile.cl/~gnavarro/CDSbook/">Compact Data Structures</a></td>
@@ -269,7 +269,7 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>    
     <tr>
       <th scope="row">9/12/26</th>
-      <td>Exercises for the Final exam</td>
+      <td>k^2^ trees. Exercises for the Final exam</td>
       <td> </td>
     </tr>    
     <tr>
