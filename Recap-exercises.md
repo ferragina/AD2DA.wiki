@@ -175,6 +175,82 @@ The LF-map must be an order-n cycle, so we cannot have LF(i)=i.
 
 * The `popcount` operation computes in constant time the number of 1's in a 64 bit integer. Which is the fastest way to compute the number of  1's among the first 20 bits of an integer?
 
+
+## Applications of hash functions
+
+
+### Cuckoo hashing
+
+Start with a single empty hash table `T` of size **11**, with slots numbered 0 through 10. Each key `k` can go in either `T[h1(k)]` or `T[h2(k)]`. The two hash functions index the same table. The symbol `//` denotes integer division (as in Python).
+
+```text
+h1(k) = k mod 11
+h2(k) = ((k // 11) + 2) mod 11
+```
+
+Always start each insertion at `h1(k)` (even when `h2(k)` is empty). If the target slot is occupied, put the incoming key there and move the displaced key to its other candidate slot. Continue until a key reaches an empty slot.
+
+1. Insert **12, 1, 13, and 24**, in that order. Show each displacement and give the final contents of all 11 slots.
+2. Which slots do you inspect when looking up key **1**? 
+3. Can key **133** also be stored with these hash functions? Justify your answer using the keys' candidate slots or the cuckoo graph.
+
+
+<details>
+
+<summary>Solution</summary>
+
+
+1. Insert the four keys
+
+First compute both candidate slots for each key.
+
+| Key | `h1(k)` | `h2(k)` |
+| ---: | ---: | ---: |
+| 12 | 1 | 3 |
+| 1 | 1 | 2 |
+| 13 | 2 | 3 |
+| 24 | 2 | 4 |
+| 133 | 1 | 3 |
+
+- **Insert 12.** Slot 1 is empty, so put 12 there.
+- **Insert 1.** Put 1 in slot 1, displacing 12. The other candidate for 12 is slot 3, which is empty.
+- **Insert 13.** Slot 2 is empty, so put 13 there.
+- **Insert 24.** Slot 2 is occupied. Follow the displacement chain below.
+
+| Step | Key being placed | Target slot | Displaced key | Next slot |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 24 | 2 | 13 | 3 |
+| 2 | 13 | 3 | 12 | 1 |
+| 3 | 12 | 1 | 1 | 2 |
+| 4 | 1 | 2 | 24 | 4 |
+| 5 | 24 | 4 | — | — |
+
+At step 4, we revisit slot 2, which now contains 24. Key 1 takes that slot and 24 moves to its other candidate, the empty slot 4. Slot 2 is an `h1` candidate for 24 and an `h2` candidate for key 1.
+
+| Slot | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Key | — | 12 | 1 | 13 | 24 | — | — | — | — | — | — |
+
+2. Look up key 1
+
+Check slot `h1(1) = 1`, which contains 12. Then check slot `h2(1) = 2`, which contains 1. Lookup takes at most two slot inspections, even when insertion displaces several keys.
+
+3. Try to insert 133
+
+**No placement exists with the original hash functions.** The four keys 12, 1, 13, and 133 have candidate slots only in the set `{1, 2, 3}`. Four keys cannot fit in three slots, regardless of where key 24 is stored.
+
+In the cuckoo graph, slots are vertices and keys are edges between their candidate slots. The edges for 12, 1, and 13 form a triangle on slots 1, 2, and 3. Key 24 adds the edge from slot 2 to slot 4. Key 133 then adds a parallel edge to the edge for 12, giving the connected component **five edges and four vertices**. A placement would have to assign every edge to a distinct endpoint, which is impossible.
+
+One way to recover is to rebuild the table with a new hash function. Keep `h2` and use this illustrative replacement for `h1`.
+
+```text
+h1_new(k) = (k + 4 * (k // 121)) mod 11
+```
+
+Reinserting 12, 1, 13, and 24 in the same order gives the table above. Now `h1_new(133) = 5`, so 133 goes straight into the empty slot 5.
+
+
+</details>    
  
 
 ## Succinct representation of trees and graphs
@@ -185,7 +261,7 @@ Use the one you prefer.
 
 
 
-### Binary tree representation
+### Binary tree representation 
 
 Consider the following binary tree (some nodes have been labeled for convenience)
 
@@ -194,6 +270,7 @@ Consider the following binary tree (some nodes have been labeled for convenience
 
 
 Describe: 1) the binary tree representation, 2) the LOUDS representation, 3) the balanced parenthesis representation
+(Note: the binary tree representation was in the 2025 program)
 
 <details> 
 <summary>Solution 1</summary>
@@ -304,7 +381,7 @@ a      b    c  d  DCBA
 
 
 
-### Succinct graph representation
+### Succinct graph representation (2025)
 
 Consider the following adjacency lists, and show ho to compress them using reference compression.
 Each list must be compressed referring to the previous list which has the largest intersection with it. 
