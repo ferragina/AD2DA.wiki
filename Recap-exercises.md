@@ -89,7 +89,28 @@ Show how to compute in linear time the lexicographically smaller longest common 
 
 ## BWT, FM-index and Wavelet trees
 
-### FM-index space usage
+
+### Sample search on a FM-index
+
+
+(Arrays and strings a 0-based).
+
+
+Your are given the BWT string L = `cnnnnbbczaaaaaa$` of an unknown input string. 
+
+1. Show that using two wavelet trees of appropriate shape you can represent L in 22 bits overall (considering only the bit strings associated to the internal nodes)
+
+2. Show how to use the backward search procedure to find the occurrences of the substring `ban` (hint: there are 2 of them)
+
+3. Assume we store the SA entries which are multiple of 5, ie `sa[0]=15`, `sa[12]=5`, `sa[13]=10`, `sa[15]=0`.   Count the number of backward steps required to locate the occurrences of `ban`. (solution: 3 steps for the first occurrence, 1 for the second). 
+
+4. Invert the BWT and verify that the occurrences of `ban` are indeed at positions 8 and 1. 
+
+
+
+
+
+### FM-index space usage (2025)
 
 Suppose we want to build an FM-index for a sequence of length $2^{32}$ over an alphabet of size 4, so that each character can be represented with two bits. 
 
@@ -108,7 +129,7 @@ Compare the space usage and running time of the two solutions. More in general, 
 
 Strategy 1 takes $2|L|$ bits for $L$, and $|L|/512$ times 4 (the alphabet size), times 32 (bits for each sample) bits for the sampled rank values. 
 
-</details>	
+</details>  
 
 
 
@@ -121,6 +142,8 @@ Using the backward search procedure, we find that the pattern `miss` appears twi
 ### FM-index locate space
 
 Estimate the total size usage of the sampled Suffix Array for a 4GB text over an alphabet of size 4, assuming that in order to locate a position of an occurrence we want to execute at most 32 applications of the LF-map. Which is the answer if the alphabet has size 16?
+
+
 
 
 ### Invalid BWTs
