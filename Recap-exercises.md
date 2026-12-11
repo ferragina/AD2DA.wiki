@@ -200,7 +200,7 @@ Always start each insertion at `h1(k)` (even when `h2(k)` is empty). If the targ
 <summary>Solution</summary>
 
 
-### 1. Insert the four keys
+**1. Insert the four keys**
 
 First compute both candidate slots for each key.
 
@@ -231,11 +231,13 @@ At step 4, we revisit slot 2, which now contains 24. Key 1 takes that slot and 2
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Key | — | 12 | 1 | 13 | 24 | — | — | — | — | — | — |
 
-2. Look up key 1
+
+**2. Look up key 1**
 
 Check slot `h1(1) = 1`, which contains 12. Then check slot `h2(1) = 2`, which contains 1. Lookup takes at most two slot inspections, even when insertion displaces several keys.
 
-3. Try to insert 133
+
+**3. Try to insert 133**
 
 **No placement exists with the original hash functions.** The four keys 12, 1, 13, and 133 have candidate slots only in the set `{1, 2, 3}`. Four keys cannot fit in three slots, regardless of where key 24 is stored.
 
@@ -251,6 +253,87 @@ Reinserting 12, 1, 13, and 24 in the same order gives the table above. Now `h1_n
 
 
 </details>    
+
+
+
+
+## Order-Preserving Minimal Perfect Hashing
+
+
+Consider the following two hash functions (the symbol `//` denotes integer division as in Python):
+
+```text
+h1(k) = k mod 11
+h2(k) = ((k // 11) + 2) mod 11
+```
+
+Construct an **order-preserving minimal perfect hash function (OPMPHF)** for `S = {12, 13, 24, 36, 47}`. Use increasing numerical order, so the smallest key must map to 0 and the largest to 4.
+
+1. Draw the graph with vertices 0 through 10 and one edge per key connecting its two hash positions.
+2. Assign labels `g[0], …, g[10]` so that `F(k) = (g[h1(k)] + g[h2(k)]) mod 5` equals the zero-based rank of every key in `S`.
+3. Give the complete label array and verify the five outputs.
+
+
+<details>
+
+<summary>Solution></summary>
+
+**1. Build the graph**
+
+| Key `k` | `h1(k)` | `h2(k)` | Desired output `rank(k)` |
+| ---: | ---: | ---: | ---: |
+| 12 | 1 | 3 | 0 |
+| 13 | 2 | 3 | 1 |
+| 24 | 2 | 4 | 2 |
+| 36 | 3 | 5 | 3 |
+| 47 | 3 | 6 | 4 |
+
+The five edges form a tree on vertices 1 through 6. The other five vertices are isolated.
+
+```mermaid
+flowchart TD
+    V3["3"] ---|12| V1["1"]
+    V3 ---|13| V2["2"]
+    V2 ---|24| V4["4"]
+    V3 ---|36| V5["5"]
+    V3 ---|47| V6["6"]
+```
+
+**2. Assign the vertex labels**
+
+For an edge `(u, v)` labeled with key `k`, require `g[u] + g[v] ≡ rank(k) (mod 5)`. Root the tree at vertex 3 and choose `g[3] = 2`. Once a parent's label is known, set the child's label to `(rank(k) - g[parent]) mod 5`. Each child has just one parent, so this traversal satisfies every edge constraint.
+
+| Edge traversed | Key | Calculation | Child label |
+| --- | ---: | --- | --- |
+| 3 → 1 | 12 | `(0 - 2) mod 5` | `g[1] = 3` |
+| 3 → 2 | 13 | `(1 - 2) mod 5` | `g[2] = 4` |
+| 2 → 4 | 24 | `(2 - 4) mod 5` | `g[4] = 3` |
+| 3 → 5 | 36 | `(3 - 2) mod 5` | `g[5] = 1` |
+| 3 → 6 | 47 | `(4 - 2) mod 5` | `g[6] = 2` |
+
+Assign 0 to the isolated vertices. The complete array is
+
+```text
+index   0  1  2  3  4  5  6  7  8  9 10
+g       0  3  4  2  3  1  2  0  0  0  0
+```
+
+**3. Verify the function**
+
+| Key `k` | Calculation | `F(k)` |
+| ---: | --- | ---: |
+| 12 | `(3 + 2) mod 5` | 0 |
+| 13 | `(4 + 2) mod 5` | 1 |
+| 24 | `(4 + 3) mod 5` | 2 |
+| 36 | `(2 + 1) mod 5` | 3 |
+| 47 | `(2 + 2) mod 5` | 4 |
+
+The outputs are distinct, fill exactly the range 0–4, and increase with the keys. The two input hash functions use modulus 11 to address the label array, while the final sum uses modulus 5 to produce a rank. The rank guarantee applies to keys in `S`.
+
+
+
+</details>
+
  
 
 ## Succinct representation of trees and graphs
