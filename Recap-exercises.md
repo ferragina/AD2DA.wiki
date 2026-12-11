@@ -257,7 +257,7 @@ Reinserting 12, 1, 13, and 24 in the same order gives the table above. Now `h1_n
 
 
 
-## Order-Preserving Minimal Perfect Hashing
+### Order-Preserving Minimal Perfect Hashing
 
 
 Consider the following two hash functions (the symbol `//` denotes integer division as in Python):
@@ -276,7 +276,7 @@ Construct an **order-preserving minimal perfect hash function (OPMPHF)** for `S 
 
 <details>
 
-<summary>Solution></summary>
+<summary>Solution</summary>
 
 **1. Build the graph**
 
@@ -331,10 +331,89 @@ g       0  3  4  2  3  1  2  0  0  0  0
 The outputs are distinct, fill exactly the range 0–4, and increase with the keys. The two input hash functions use modulus 11 to address the label array, while the final sum uses modulus 5 to produce a rank. The rank guarantee applies to keys in `S`.
 
 
-
 </details>
 
  
+
+### Spectral Bloom Filter
+
+
+Start with an array `C` of **11 counters**, indexed from 0 to 10 and initialized to zero. 
+Use the same hash functions as in the preceding exercises:
+
+```text
+h1(k) = k mod 11
+h2(k) = ((k // 11) + 2) mod 11
+```
+
+Use the **Minimum Selection** rule. For each occurrence of a key `k`, increment both counters at its hash positions. Estimate its frequency as `min(C[h1(k)], C[h2(k)])`. All keys used in this exercise hash to two distinct positions.
+
+Insert the keys in the order shown, with the indicated multiplicities.
+
+| Key | Number of occurrences |
+| ---: | ---: |
+| 12 | 2 |
+| 13 | 3 |
+| 24 | 4 |
+| 36 | 1 |
+| 47 | 2 |
+
+1. Compute the two hash positions of each inserted key. Show the counter array after each group of insertions.
+2. Estimate the frequencies of all five inserted keys and of the absent keys **0** and **25**. Which estimates are exact? Explain each error.
+3. Suppose we need to report all keys with estimated frequency **at least 4**. Among the seven queried keys, which ones are reported? Which ones actually meet the threshold?
+
+
+<details>
+    <summary>Solution</summary>
+
+**1. Fill the counter array**
+
+Each occurrence adds 1 to both of its counters, so inserting `m` copies adds `m` to each of the two positions.
+
+| Key | `h1(k)` | `h2(k)` | Amount added at each position |
+| ---: | ---: | ---: | ---: |
+| 12 | 1 | 3 | 2 |
+| 13 | 2 | 3 | 3 |
+| 24 | 2 | 4 | 4 |
+| 36 | 3 | 5 | 1 |
+| 47 | 3 | 6 | 2 |
+
+| After inserting | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2 copies of 12 | 0 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 3 copies of 13 | 0 | 2 | 3 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 4 copies of 24 | 0 | 2 | 7 | 5 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 copy of 36 | 0 | 2 | 7 | 6 | 4 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 2 copies of 47 | 0 | 2 | 7 | 8 | 4 | 1 | 2 | 0 | 0 | 0 | 0 |
+
+**2. Estimate the frequencies**
+
+| Key | Hash positions | Counter values | Estimated frequency | True frequency |
+| ---: | --- | --- | ---: | ---: |
+| 12 | 1, 3 | 2, 8 | 2 | 2 |
+| 13 | 2, 3 | 7, 8 | **7** | 3 |
+| 24 | 2, 4 | 7, 4 | 4 | 4 |
+| 36 | 3, 5 | 8, 1 | 1 | 1 |
+| 47 | 3, 6 | 8, 2 | 2 | 2 |
+| 0 | 0, 2 | 0, 7 | 0 | 0 |
+| 25 | 3, 4 | 8, 4 | **4** | 0 |
+
+- **Exact estimates.** Each of 12, 24, 36, and 47 has one counter that receives increments only from that key. Key 0 hashes to an untouched counter, so its estimate is also exact.
+- **Overestimate for 13.** Counter 2 also receives four increments from 24. Counter 3 receives five additional increments from 12, 36, and 47. Even the smaller of the two counters exceeds 13's true frequency.
+- **False positive for 25.** Key 25 was never inserted, but its two counters are already positive. Counter 3 was incremented by several keys, and counter 4 was incremented by 24.
+
+With insertions only and counters large enough to hold their values, each occurrence of a key contributes to both of its counters. Each counter therefore holds at least the key's true frequency, so their minimum can only equal or overestimate it.
+
+**3. Query with threshold**
+
+The filter reports **13, 24, and 25**, whose estimated frequencies are 7, 4, and 4. Only **24** truly occurs at least four times. Keys 13 and 25 are false positives for this threshold. Every key whose true frequency reaches the threshold is reported because the estimate is an upper bound.
+
+</details>
+
+
+
+
+
 
 ## Succinct representation of trees and graphs
 
