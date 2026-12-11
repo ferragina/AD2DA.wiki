@@ -125,23 +125,23 @@ If students wish to train themselves on the topics of this course, they can sele
       <td>Codes: nonsingular, uniquely decodable and prefix free (istantaneous). Kraft inequality.
           Integer coding. Prefix free integer codes: Unary and Elias Gamma.
           Optimal length of an instantaneous code.</td>
-      <td>Sects 11, 11.1. <a href="slides/kraft.pdf">Slides</a></td>
+      <td>Sects. 11, 11.1. <a href="slides/kraft.pdf">Slides</a></td>
     </tr>
     <tr>
       <th scope="row">6/10/26</th>
       <td>Entropy and its relationship with Huffman codes. Elias delta code. Variable-byte codes.
-      <td>Sect 12.1, 11.1, 11.4  
+      <td>Sects. 12.1, 11.1, 11.4  
           <a href="slides/VBcodes.pdf">Slides</a> <a href="code/VBcodes.ipynb">Python notebook</a></td>
     </tr>
     <tr>
       <th scope="row">7/10/26</th>
       <td>Elias-Fano code: description, space bound and access operation. Exercises on the different integer coding schemes. 
-      <td>Sects 11.6<a href="slides/eliasFano.pdf">Slides Elias Fano</a> </td>
+      <td>Sect. 11.6, <a href="slides/eliasFano.pdf">Slides Elias Fano</a> </td>
     </tr>
     <tr>
       <th scope="row">12/10/26</th>
       <td>Rank/Select operations on binary strings. Elias-Fano code: nextGEQ operation. Exercises on Elias-Fano coding. 
-      <td>Sects 11.6, 15.1.1   <a href="slides/introRankSelect.pdf">Slides rank/select</a> (up to page 6).</td>
+      <td>Sects. 11.6, 15.1.1   <a href="slides/introRankSelect.pdf">Slides rank/select</a> (up to page 6).</td>
     </tr>
     <tr>
       <th scope="row">13/10/26 (morning)</th>
@@ -174,19 +174,19 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>
     <tr> <th scope="row">26/10/26</th>
       <td>Substring search: suffix tries and suffix trees.</td>
-      <td> Sect. 10.1, 10.2, 10.3. 
+      <td> Sects. 10.1, 10.2, 10.3. 
             Slides: <a href="slides/07_tries_and_suffix_tries_v2_edited.pdf">suffix tries</a>,
       <a href="slides/08_suffix_trees_v3.pdf">suffix trees</a> </td>
     </tr>
     <tr> <th scope="row">27/10/26</th>
       <td>Exercise: finding repetitions on suffix trees. Suffix arrays and LCP arrays.</td>
-      <td> Sect. 10.1, 10.2, 10.3. 
+      <td> Sects. 10.1, 10.2, 10.3. 
            Slides: <a href="slides/09_suffix_arrays_v3.pdf">suffix arrays</a> </td>
     </tr>
     <tr> <th scope="row">28/10/26</th>
       <td>Skew algorithm for suffix array construction. 
           From the suffix tree to SA/LCP array and viceversa.</td>
-      <td> Sect. 10.2, 10.3. 
+      <td> Sects. 10.2, 10.3. 
            Slides: <a href="slides/skew.pdf">suffix arrays</a> </td>
     </tr>
     <tr> <th scope="row">2/11/26</th>
@@ -221,7 +221,7 @@ If students wish to train themselves on the topics of this course, they can sele
     <tr> <th scope="row">16/11/26</th>
       <td>The Dictionary problem: Direct-Address Tables, Hash tables with chaining, results for simple uniform hashing. 
           Results for universal hashing: average length of the longest lists using 1 or 2 hash functions. </td>
-      <td>Sects 8.1, 8.2, 8.3 (no proof of Theorem 8.3)</td>
+      <td>Sects. 8.1, 8.2, 8.3 (no proof of Theorem 8.3)</td>
     </tr>
     <tr>
       <th scope="row">17/11/26</th>
@@ -231,12 +231,12 @@ If students wish to train themselves on the topics of this course, they can sele
     <tr>
       <th scope="row">18/11/26</th>
       <td>Construction and properties of universal hash functions</td>
-      <td>Sects 8.3</td>
+      <td>Sect. 8.3</td>
     </tr>
     <tr>
       <th scope="row">23/11/26</th>
       <td>Power of two choices. Cuckoo Hashing (1)</td>
-      <td>Sects 8.3, 88.6</td>
+      <td>Sects. 8.3, 8.6</td>
     </tr>
     <tr>
       <th scope="row">24/11/26</th>
@@ -246,7 +246,7 @@ If students wish to train themselves on the topics of this course, they can sele
     <tr>
       <th scope="row">25/11/26</th>
       <td>Order Preserving Minimal Perfect Hashing. Bloom filters (1)</td>
-      <td>Sects 8.4 8.7</td>
+      <td>Sects. 8.4 8.7</td>
     </tr>
     <tr>
       <th scope="row">30/11/26</th>
@@ -269,12 +269,12 @@ If students wish to train themselves on the topics of this course, they can sele
     </tr>    
     <tr>
       <th scope="row">9/12/26</th>
-      <td>k^2^ trees. Exercises for the Final exam</td>
-      <td> </td>
+      <td>$k^2$ trees. Exercises for the Final exam</td>
+      <td>Sect. 15.3.2 <a href="slides/k2_tree.pdf">Slides</a> </td>
     </tr>    
     <tr>
       <th scope="row">15/12/26</th>
-      <td>Final exam: room C1 (only for students who passed the midterm)</td>
+      <td>Final exam: room C1 11:00 AM (only for students who passed the midterm)</td>
       <td> </td>
     </tr>    
   </tbody>
