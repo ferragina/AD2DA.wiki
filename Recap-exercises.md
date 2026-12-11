@@ -562,6 +562,20 @@ Id    OutDeg    Successors
 For each node, except the first, specify Reference, Copy Lists and Extra nodes. 
 
 
+### Find the matrix
+
+Which binary matrix as the $K^2$-tree representation given by the string `(1001)`$^7$ (28 bits in total) 
+
+
+<details> 
+
+<summary>Answer</summary>
+
+The 8x8 ide tity matrix. 
+
+</details>
+
+
 
 ### $K^2$ representation 
 
@@ -574,7 +588,8 @@ Draw the $k^2$ tree encoding the following matrix:
 and compute the succinct binary representation of the tree.
 
 
-</details>
+
+
 
 <details> 
 
