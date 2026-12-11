@@ -200,7 +200,7 @@ Always start each insertion at `h1(k)` (even when `h2(k)` is empty). If the targ
 <summary>Solution</summary>
 
 
-1. Insert the four keys
+### 1. Insert the four keys
 
 First compute both candidate slots for each key.
 
